@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "episodes": 4800,
+  "splits": {
+    "development": 1200,
+    "calibration": 1200,
+    "test": 2400
+  },
+  "unique_parameterized_networks": 4800,
+  "analytic_checks": true,
+  "known_graph_inference": true,
+  "hidden_graph_inference": false,
+  "policy_evaluation": false,
+  "topology_disjoint": false
+}

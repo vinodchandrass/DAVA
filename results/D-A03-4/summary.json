@@ -1,0 +1,24 @@
+{
+  "experiment": "D-A03.4",
+  "status": "PASS",
+  "configurations": 2000,
+  "horizons": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "policies": 11,
+  "policy_evaluations": 88000,
+  "matched_comparisons": 40000,
+  "maximum_feature_recovery_error": 0.0,
+  "maximum_oracle_recovery_error": 0.0,
+  "frozen_artifact_integrity": true,
+  "test_time_training": false,
+  "test_time_threshold_adjustment": false,
+  "adaptive_posterior_updates": true,
+  "exact_policy_expectation": true,
+  "baseline_protection_enabled": false,
+  "fresh_external_validation": false,
+  "runtime_seconds": 339.6857340000006
+}

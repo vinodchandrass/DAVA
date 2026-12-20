@@ -1,0 +1,46 @@
+experiment,implementation,prerequisites,reconstructed_command,qualification
+D-P01,D_P01_exact_posterior.py,,python experiments/D_P01_exact_posterior.py,Historical execution not rerun; restore required files first
+D-P02,D_P02_nonidentifiability.py,,python experiments/D_P02_nonidentifiability.py,Historical execution not rerun; restore required files first
+D-P03,D_P03_structural_value.py,,python experiments/D_P03_structural_value.py,Historical execution not rerun; restore required files first
+D-P03B,D_P03B_blackwell_dominance.py,,python experiments/D_P03B_blackwell_dominance.py,Historical execution not rerun; restore required files first
+D-P04,D_P04_sequential_oracle.py,,python experiments/D_P04_sequential_oracle.py,Historical execution not rerun; restore required files first
+D-P05,D_P05_greedy_complementarity.py,D-P04,python experiments/D_P05_greedy_complementarity.py,Historical execution not rerun; restore required files first
+D-P06,D_P06_limited_lookahead.py,D-P04,python experiments/D_P06_limited_lookahead.py,Historical execution not rerun; restore required files first
+D-C01,D_C01_exact_separation.py,,python experiments/D_C01_exact_separation.py,Historical execution not rerun; restore required files first
+D-C03,D_C03_exact_degradation.py,D-P06,python experiments/D_C03_exact_degradation.py,Historical execution not rerun; restore required files first
+D-C04-C05,D_C04_C05_exact_decomposition.py,D-P05,python experiments/D_C04_C05_exact_decomposition.py,Historical execution not rerun; restore required files first
+D-A01-1,D_A01_1_ancestry_diagnostics.py,D-P04,python experiments/D_A01_1_ancestry_diagnostics.py,Historical execution not rerun; restore required files first
+D-A01-2,D_A01_2_multivariate_diagnostics.py,D-A01-1,python experiments/D_A01_2_multivariate_diagnostics.py,Historical execution not rerun; restore required files first
+D-A01-3,D_A01_3_independent_validation.py,D-A01-1,python experiments/D_A01_3_independent_validation.py,Historical execution not rerun; restore required files first
+D-A02-1,D_A02_1_complementarity_diagnostics.py,D-A01-1; D-A01-3,python experiments/D_A02_1_complementarity_diagnostics.py,Historical execution not rerun; restore required files first
+D-A03-1,D_A03_1_extended_horizon.py,D-A02-1,python experiments/D_A03_1_extended_horizon.py,Historical execution not rerun; restore required files first
+D-A03-1B,D_A03_1B_exact_horizon_counterexamples.py,D-A03-1,python experiments/D_A03_1B_exact_horizon_counterexamples.py,Historical execution not rerun; restore required files first
+D-A03-2,D_A03_2_horizon_conditioned_screening.py,D-A03-1,python experiments/D_A03_2_horizon_conditioned_screening.py,Historical execution not rerun; restore required files first
+D-A03-3,D_A03_3_fixed_threshold_validation.py,D-A03-2,python experiments/D_A03_3_fixed_threshold_validation.py,Historical execution not rerun; restore required files first
+D-A03-4,D_A03_4_adaptive_planning.py,D-A03-3,python experiments/D_A03_4_adaptive_planning.py,Historical execution not rerun; restore required files first
+D-A03-5A,D_A03_5A_optimized_inference.py,D-A03-3,python experiments/D_A03_5A_optimized_inference.py,Historical execution not rerun; restore required files first
+D-A03-5B,D_A03_5B_optimized_planning.py,D-A03-3; D-A03-4,python experiments/D_A03_5B_optimized_planning.py,Historical execution not rerun; restore required files first
+D-A03-5C,D_A03_5C_matched_budgets.py,D-A03-3,python experiments/D_A03_5C_matched_budgets.py,Historical execution not rerun; restore required files first
+D-A03-6A,D_A03_6A_nominal_protection.py,D-A03-3; D-A03-5C,python experiments/D_A03_6A_nominal_protection.py,Historical execution not rerun; restore required files first
+D-A04,D_A04_robust_acquisition.py,D-A03-3,python experiments/D_A04_robust_acquisition.py,Historical execution not rerun; restore required files first
+D-A05-1,D_A05_1_network_generator.py,,python experiments/D_A05_1_network_generator.py,Historical execution not rerun; restore required files first
+D-A05-2,D_A05_2_concealed_acquisition.py,D-A05-1,python experiments/D_A05_2_concealed_acquisition.py,Historical execution not rerun; restore required files first
+D-A05-3-pilot,D_A05_3_integrated.py,D-A05-1; D-A05-2,python experiments/D_A05_3_integrated.py --reps 1 --output results/D-A05-3-pilot,Pilot command inferred from row count; original invocation not preserved
+D-A05-3,D_A05_3_integrated.py,D-A05-1; D-A05-2,python experiments/D_A05_3_integrated.py --reps 100,Historical execution not rerun; restore required files first
+D-A06-2-pilot,D_A06_2_llm_agent_pilot.py,D-A05-1; D-A05-2; Ollama,python experiments/D_A06_2_llm_agent_pilot.py --episodes 4 --model llama3.2:3b --output results/D-A06-2-pilot,Historical execution not rerun; restore required files first
+D-A06-3A,D_A06_3A_textual_benchmark.py,D-A05-1,python experiments/D_A06_3A_textual_benchmark.py --per-split 200,Historical execution not rerun; restore required files first
+D-A06-3B-pilot,D_A06_3B_extraction_calibration.py,D-A06-3A; Ollama,python experiments/D_A06_3B_extraction_calibration.py --networks 24 --batch 8 --model llama3.2:3b --output results/D-A06-3B-pilot,Historical execution not rerun; restore required files first
+D-A06-3B-R1,D_A06_3B_R1_corrected.py,D-A06-3A; Ollama,python experiments/D_A06_3B_R1_corrected.py --networks 24 --batch 4 --model llama3.2:3b,Historical execution not rerun; restore required files first
+D-A06-3C,D_A06_3C_structural_certification.py,D-A06-3B-R1; Ollama,python experiments/D_A06_3C_structural_certification.py --model llama3.2:3b,Historical execution not rerun; restore required files first
+D-A06-4,D_A06_4_integrated_evaluation.py,D-A05-2; D-A06-3A; D-A06-3B-R1; Ollama,python experiments/D_A06_4_integrated_evaluation.py --model llama3.2:3b --networks 96,Historical execution not rerun; restore required files first
+D-A06-5,D_A06_5_cross_model.py,D-A06-3A; D-A06-4; Ollama,python experiments/D_A06_5_cross_model.py,Historical execution not rerun; restore required files first
+D-A07-2A,D_A07_2A_R1_corpus_preparation.py,AVeriTeC pinned revision,python experiments/D_A07_2A_R1_corpus_preparation.py,Historical execution not rerun; restore required files first
+D-A07-2B,D_A07_2B_ancestry_candidates.py,D-A07-2A,python experiments/D_A07_2B_ancestry_candidates.py,Historical execution not rerun; restore required files first
+D-A07-2C-2C,MISSING,D-A07-2B,,Original code not recovered; no executable command claimed
+D-A07-2C-2D,MISSING,D-A07-2C-2C,,Original code not recovered; no executable command claimed
+D-A07-3-A08,D_A07_3_A08_external.py,D-A07-2A; Ollama; stance cache,python experiments/D_A07_3_A08_external.py --model llama3.2:3b,Historical execution not rerun; restore required files first
+D-A07-3-R1,MISSING,D-A07-3-A08; exclusion mapping,,Original code not recovered; no executable command claimed
+D-A07-4A,D_A07_4A_traceable_benchmark.py,D-A07-2A,python experiments/D_A07_4A_traceable_benchmark.py --per-split 100,Historical execution not rerun; restore required files first
+D-A07-4BC,D_A07_4BC_policy_replay.py,D-A07-4A; D-A07-3-A08/cache,python experiments/D_A07_4BC_policy_replay.py,Historical execution not rerun; restore required files first
+D-A07-4D,D_A07_4D_semantic_prepare_R1.py,D-A07-4A; Ollama; original checkpoints,python experiments/D_A07_4D_semantic_prepare_R1.py --split development,R1 candidate only; executed revision and exact arguments not fully pinned
+D-A08-R1,D_A08_R1_cost_sensitivity.py,D-A07-3-A08; D-A07-2A; stance cache,python experiments/D_A08_R1_cost_sensitivity.py,Historical execution not rerun; restore required files first

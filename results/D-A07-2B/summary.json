@@ -1,0 +1,49 @@
+{
+  "status": "PASS candidate preparation",
+  "seed": 20261230,
+  "input_hashes_verified": true,
+  "partitions": {
+    "development": {
+      "pairs": 9884,
+      "strata": {
+        "same_url": 1803,
+        "cross_domain_other": 5440,
+        "same_domain": 1534,
+        "cross_domain_high_overlap": 221,
+        "missing_url": 886
+      },
+      "annotation_sample": 100,
+      "verified_ancestry_edges": 0
+    },
+    "calibration": {
+      "pairs": 2137,
+      "strata": {
+        "missing_url": 141,
+        "cross_domain_other": 1194,
+        "same_domain": 334,
+        "same_url": 416,
+        "cross_domain_high_overlap": 52
+      },
+      "annotation_sample": 100,
+      "verified_ancestry_edges": 0
+    },
+    "heldout": {
+      "pairs": 2076,
+      "strata": {
+        "same_domain": 295,
+        "cross_domain_other": 1225,
+        "missing_url": 107,
+        "cross_domain_high_overlap": 98,
+        "same_url": 351
+      },
+      "annotation_sample": 100,
+      "verified_ancestry_edges": 0
+    }
+  },
+  "near_duplicate_candidates": 140,
+  "near_duplicate_threshold": 0.85,
+  "ancestry_validated": false,
+  "semantic_model_used": false,
+  "annotation_sampling": "up to 20 pairs per stratum per partition; not prevalence representative",
+  "script_sha256": "a908ae0f178c8bc3316a7a13e143c39c68a68c03fd8e974bc9201f0a21dc4af7"
+}

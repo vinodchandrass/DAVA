@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "configurations": 2000,
+  "policy_evaluations": 160000,
+  "trajectory_evaluations": 32000,
+  "budget_violations": 0,
+  "maximum_oracle_recovery_error": 0.0,
+  "frozen_integrity": true,
+  "per_decision_cap": true,
+  "diagnostics_in_state_cap": false,
+  "diagnostics_in_latency": true,
+  "external_tool_latency_included": false,
+  "runtime_seconds": 1122.3262369000004
+}

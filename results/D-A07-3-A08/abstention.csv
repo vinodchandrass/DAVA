@@ -1,0 +1,49 @@
+label,policy,budget,discount,abstain
+Conflicting Evidence/Cherrypicking,adaptive,1,0.0,0.47368421052631576
+Conflicting Evidence/Cherrypicking,adaptive,2,0.0,0.631578947368421
+Conflicting Evidence/Cherrypicking,adaptive,3,0.0,0.5263157894736842
+Conflicting Evidence/Cherrypicking,discount,1,0.0,0.47368421052631576
+Conflicting Evidence/Cherrypicking,discount,1,0.5,0.47368421052631576
+Conflicting Evidence/Cherrypicking,discount,1,1.0,0.47368421052631576
+Conflicting Evidence/Cherrypicking,discount,2,0.0,0.631578947368421
+Conflicting Evidence/Cherrypicking,discount,2,0.5,0.631578947368421
+Conflicting Evidence/Cherrypicking,discount,2,1.0,0.7105263157894737
+Conflicting Evidence/Cherrypicking,discount,3,0.0,0.5789473684210527
+Conflicting Evidence/Cherrypicking,discount,3,0.5,0.5789473684210527
+Conflicting Evidence/Cherrypicking,discount,3,1.0,0.6052631578947368
+Conflicting Evidence/Cherrypicking,document,1,0.0,0.47368421052631576
+Conflicting Evidence/Cherrypicking,document,2,0.0,0.631578947368421
+Conflicting Evidence/Cherrypicking,document,3,0.0,0.5263157894736842
+Conflicting Evidence/Cherrypicking,domain,1,0.0,0.47368421052631576
+Conflicting Evidence/Cherrypicking,domain,2,0.0,0.5526315789473685
+Conflicting Evidence/Cherrypicking,domain,3,0.0,0.5263157894736842
+Conflicting Evidence/Cherrypicking,independent,1,0.0,0.47368421052631576
+Conflicting Evidence/Cherrypicking,independent,2,0.0,0.7105263157894737
+Conflicting Evidence/Cherrypicking,independent,3,0.0,0.6052631578947368
+Conflicting Evidence/Cherrypicking,robust,1,0.0,0.47368421052631576
+Conflicting Evidence/Cherrypicking,robust,2,0.0,0.47368421052631576
+Conflicting Evidence/Cherrypicking,robust,3,0.0,0.47368421052631576
+Not Enough Evidence,adaptive,1,0.0,0.4
+Not Enough Evidence,adaptive,2,0.0,0.5428571428571428
+Not Enough Evidence,adaptive,3,0.0,0.42857142857142855
+Not Enough Evidence,discount,1,0.0,0.4
+Not Enough Evidence,discount,1,0.5,0.4
+Not Enough Evidence,discount,1,1.0,0.4
+Not Enough Evidence,discount,2,0.0,0.5428571428571428
+Not Enough Evidence,discount,2,0.5,0.5428571428571428
+Not Enough Evidence,discount,2,1.0,0.6571428571428571
+Not Enough Evidence,discount,3,0.0,0.45714285714285713
+Not Enough Evidence,discount,3,0.5,0.42857142857142855
+Not Enough Evidence,discount,3,1.0,0.4857142857142857
+Not Enough Evidence,document,1,0.0,0.4
+Not Enough Evidence,document,2,0.0,0.5428571428571428
+Not Enough Evidence,document,3,0.0,0.42857142857142855
+Not Enough Evidence,domain,1,0.0,0.4
+Not Enough Evidence,domain,2,0.0,0.5428571428571428
+Not Enough Evidence,domain,3,0.0,0.45714285714285713
+Not Enough Evidence,independent,1,0.0,0.4
+Not Enough Evidence,independent,2,0.0,0.6571428571428571
+Not Enough Evidence,independent,3,0.0,0.4857142857142857
+Not Enough Evidence,robust,1,0.0,0.4
+Not Enough Evidence,robust,2,0.0,0.4
+Not Enough Evidence,robust,3,0.0,0.4

@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "seed": 20261225,
+  "counts": {
+    "development_reports": 4130,
+    "development_unclear": 647,
+    "development_edges": 3412,
+    "development_explicit_edges": 1691,
+    "development": 200,
+    "calibration_reports": 4130,
+    "calibration_unclear": 613,
+    "calibration_edges": 3435,
+    "calibration_explicit_edges": 1762,
+    "calibration": 200,
+    "test_reports": 4130,
+    "test_unclear": 560,
+    "test_edges": 3429,
+    "test_explicit_edges": 1749,
+    "test": 200
+  },
+  "unique_networks": 600,
+  "synthetic": true,
+  "template_disjoint": true,
+  "topology_family_disjoint": false,
+  "semantic_paraphrases_human_validated": false,
+  "real_world": false,
+  "source_generator_sha256": "b2eec42ed3c95a863889eaf877c1e084052932e4e2b8dbcc1834cc598f5c62c8",
+  "script_sha256": "4a12e6c4ed2827510a7805b1ffeeb6277c2e5fe6f9f2cc8cd30a707ec3c11c4a",
+  "files": {
+    "development_observations.jsonl.gz": "54da81240a390d07def9af57b37e7a26cd154dd0ec65e4b110a30ade182f3f5f",
+    "development_ground_truth.jsonl.gz": "2b78b6ae465bc77652b7da92dc9dcba19a63b26294d716e7b92aa8357da5a95f",
+    "calibration_observations.jsonl.gz": "c3ce832269d0a49b642b96a25be08fbcd6f62eb2e72ed893f628602d26880c27",
+    "calibration_ground_truth.jsonl.gz": "15d0a6c240d2be4cb6f7668e4ac9b1da473ce1bd798e1a4d63787f67b5e19f95",
+    "test_observations.jsonl.gz": "5b7f6c6b0fe1fafd22a1601256e99ecde5922c02b0ab2f3458a8ca7a8288e087",
+    "test_ground_truth.jsonl.gz": "2692ed74c615bc862e209d85ec435c3928485c9683ed56281422c29d8bcd2f28"
+  }
+}

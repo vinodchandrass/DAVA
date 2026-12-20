@@ -1,0 +1,88 @@
+{
+  "status": "PASS corpus preparation",
+  "commit": "7c62d1ec8df3fb560d6efe2b85fa191135636f81",
+  "seed": 20261229,
+  "source_hashes": {
+    "train": "0e907703822cb7a494e9ad2f61ff5bfaeb5d1157cfd19e22c0091634a9056427",
+    "dev": "f0c1f7146d511983c47f3ef77a546f34b8b15c391ce18ea60cacc1a4058df5ed"
+  },
+  "source_counts": {
+    "train": 3068,
+    "dev": 500
+  },
+  "eligible_source_counts": {
+    "train": 3067,
+    "dev": 500
+  },
+  "excluded_invalid_counts": {
+    "train": 1
+  },
+  "evidence_issue_count": 0,
+  "record_reconciliation": true,
+  "audit_hashes": {
+    "excluded_invalid_records.json": "f711df47f1402f3fcac6f3a084be9a63458b02e6e6ac79ad150e2d151ba05522",
+    "excluded_train_overlap.json": "8a4a18f282113599d17410dca7c47295056c7b0652d18dca3d5e78abf33858e8",
+    "evidence_issues.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "excluded_train_overlap": 6,
+  "partitions": {
+    "development": {
+      "claims": 2450,
+      "labels": {
+        "Supported": 692,
+        "Refuted": 1388,
+        "Conflicting Evidence/Cherrypicking": 144,
+        "Not Enough Evidence": 226
+      },
+      "evidence_answers": 6810,
+      "claims_without_evidence": 0,
+      "answers_with_url": 6482,
+      "unique_exact_urls": 4562,
+      "unique_domains": 1379,
+      "claims_with_repeated_exact_url": 845,
+      "verified_ancestry_edges": 0
+    },
+    "calibration": {
+      "claims": 611,
+      "labels": {
+        "Not Enough Evidence": 54,
+        "Refuted": 354,
+        "Supported": 152,
+        "Conflicting Evidence/Cherrypicking": 51
+      },
+      "evidence_answers": 1652,
+      "claims_without_evidence": 0,
+      "answers_with_url": 1593,
+      "unique_exact_urls": 1182,
+      "unique_domains": 460,
+      "claims_with_repeated_exact_url": 211,
+      "verified_ancestry_edges": 0
+    },
+    "heldout": {
+      "claims": 500,
+      "labels": {
+        "Refuted": 305,
+        "Supported": 122,
+        "Not Enough Evidence": 35,
+        "Conflicting Evidence/Cherrypicking": 38
+      },
+      "evidence_answers": 1399,
+      "claims_without_evidence": 0,
+      "answers_with_url": 1360,
+      "unique_exact_urls": 1009,
+      "unique_domains": 436,
+      "claims_with_repeated_exact_url": 176,
+      "verified_ancestry_edges": 0
+    }
+  },
+  "output_hashes": {
+    "development": "9646c94a18f317559e62f3b1910400559a720727fab50a5147f781874b79f066",
+    "calibration": "f804d4bed64072f3b18deceb7e245a43172c08bb730574df6e3aec3155768d9e",
+    "heldout": "72d02046697b012295aab573f957d563462397852c50cacb2d9b7d62af7881f5"
+  },
+  "script_sha256": "dd699f78d4a9e5e72163760eeb3dcddceb4d4ed3bba3edd6d4fb5d11d76abc5a",
+  "official_test_available": false,
+  "ancestry_validated": false,
+  "near_duplicate_audit": false,
+  "gold_evidence_not_blind_retrieval": true
+}

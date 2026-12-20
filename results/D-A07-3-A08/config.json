@@ -1,0 +1,12 @@
+{
+  "model": "llama3.2:3b",
+  "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+  "corpus": {
+    "development": "9646c94a18f317559e62f3b1910400559a720727fab50a5147f781874b79f066",
+    "calibration": "f804d4bed64072f3b18deceb7e245a43172c08bb730574df6e3aec3155768d9e",
+    "heldout": "72d02046697b012295aab573f957d563462397852c50cacb2d9b7d62af7881f5"
+  },
+  "script": "f8c08277b1581f41ed3d47f72f44e820176cbc230f48c74f71cb09a8f943ab4c",
+  "interface": "9e363fc7c16edcb9aa9346ec865e35f01ab4912d5ecab4f01e77ce6d20090efc",
+  "seed": 20261231
+}

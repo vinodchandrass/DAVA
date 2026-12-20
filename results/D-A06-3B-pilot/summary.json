@@ -1,0 +1,55 @@
+{
+  "status": "PASS execution",
+  "networks_per_split": 24,
+  "reports": 1005,
+  "llm_batches": 155,
+  "metrics": [
+    {
+      "split": "calibration",
+      "method": "rule",
+      "reports": 505,
+      "stance_accuracy": 1.0,
+      "invalid": 0,
+      "edge_precision": 1.0,
+      "edge_recall": 1.0,
+      "edge_f1": 1.0
+    },
+    {
+      "split": "calibration",
+      "method": "llm",
+      "reports": 505,
+      "stance_accuracy": 0.27524752475247527,
+      "invalid": 343,
+      "edge_precision": 0.3939393939393939,
+      "edge_recall": 0.06666666666666667,
+      "edge_f1": 0.11403508771929824,
+      "confidence_brier_raw": 0.10876543209876542,
+      "confidence_brier_calibrated": 0.10868958435436067
+    },
+    {
+      "split": "test",
+      "method": "rule",
+      "reports": 500,
+      "stance_accuracy": 1.0,
+      "invalid": 0,
+      "edge_precision": 1.0,
+      "edge_recall": 1.0,
+      "edge_f1": 1.0
+    },
+    {
+      "split": "test",
+      "method": "llm",
+      "reports": 500,
+      "stance_accuracy": 0.26,
+      "invalid": 350,
+      "edge_precision": 0.34285714285714286,
+      "edge_recall": 0.06593406593406594,
+      "edge_f1": 0.11059907834101383,
+      "confidence_brier_raw": 0.10486666666666666,
+      "confidence_brier_calibrated": 0.10601537492123506
+    }
+  ],
+  "synthetic": true,
+  "calibration_fit_on_calibration_only": true,
+  "actual_claim_truth_calibration": false
+}

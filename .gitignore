@@ -1,3 +1,11 @@
 __pycache__/
-*.py[cod]
 .venv/
+*.pyc
+*.joblib
+*.jsonl
+*.jsonl.gz
+results/**/cache/
+results/**/checkpoints/
+data/external/
+figure_sources/*.png
+figure_sources/*.pdf

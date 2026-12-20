@@ -1,0 +1,14 @@
+{
+  "experiment": "D-A07.2C.2D",
+  "candidate_records": 140,
+  "candidate_endpoints": 280,
+  "endpoint_status": {
+    "EXACT_ID_AND_TEXT": 221,
+    "NO_CORPUS_MATCH": 49,
+    "LOCAL_TEXT_MATCH": 10
+  },
+  "nonexact_endpoints": 59,
+  "original_files_modified": false,
+  "automatic_reassignment": false,
+  "semantic_leakage_validated": false
+}

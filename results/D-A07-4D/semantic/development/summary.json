@@ -1,0 +1,18 @@
+{
+  "status": "NO accepted scenarios",
+  "split": "development",
+  "mock": false,
+  "attempted": 90,
+  "accepted": 0,
+  "rejected": 90,
+  "generator": "qwen3:4b",
+  "verifier": "llama3.2:3b",
+  "semantic_fidelity_independently_validated": false,
+  "full_DAVA": false,
+  "policy_evaluation": false,
+  "files": {
+    "ground_truth.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "observations.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "rejected.jsonl": "ce7052240ca21a7aca362990ea0cd7ce28531f34e5af82b3185a51237e67533f"
+  }
+}

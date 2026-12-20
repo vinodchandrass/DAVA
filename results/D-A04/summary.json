@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "configurations": 400,
+  "evaluations": 9600,
+  "ensemble_models": 17,
+  "robust_violations": 0,
+  "continuous_set_certified": false,
+  "certification_budget_enforced": false,
+  "runtime_seconds": 51.99397869999666
+}

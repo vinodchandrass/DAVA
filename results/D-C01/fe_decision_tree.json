@@ -1,0 +1,258 @@
+{
+  "path": "ROOT",
+  "remaining_budget": 3,
+  "reach_probability": "1",
+  "belief": [
+    "9/178",
+    "5/178",
+    "72/89",
+    "10/89"
+  ],
+  "posterior_truth": "82/89",
+  "optimal_risk": "59429/356000",
+  "optimal_risk_decimal": 0.16693539325842696,
+  "stop_risk": "2/5",
+  "selected_action": "F",
+  "candidate_action_risks": {
+    "F": "59429/356000",
+    "E": "59429/356000"
+  },
+  "children": [
+    {
+      "path": "ROOT/F=0",
+      "remaining_budget": 2,
+      "reach_probability": "22/89",
+      "belief": [
+        "9/55",
+        "1/11",
+        "36/55",
+        "1/11"
+      ],
+      "posterior_truth": "41/55",
+      "optimal_risk": "1821/5500",
+      "optimal_risk_decimal": 0.3310909090909091,
+      "stop_risk": "2/5",
+      "selected_action": "F",
+      "candidate_action_risks": {
+        "F": "1821/5500",
+        "E": "1821/5500"
+      },
+      "children": [
+        {
+          "path": "ROOT/F=0/F=0",
+          "remaining_budget": 1,
+          "reach_probability": "194/2225",
+          "belief": [
+            "36/97",
+            "20/97",
+            "36/97",
+            "5/97"
+          ],
+          "posterior_truth": "41/97",
+          "optimal_risk": "237/970",
+          "optimal_risk_decimal": 0.2443298969072165,
+          "stop_risk": "2/5",
+          "selected_action": "E",
+          "candidate_action_risks": {
+            "F": "129/485",
+            "E": "237/970"
+          },
+          "children": [
+            {
+              "path": "ROOT/F=0/F=0/E=0",
+              "remaining_budget": 0,
+              "reach_probability": "97/2225",
+              "belief": [
+                "342/485",
+                "20/97",
+                "18/485",
+                "5/97"
+              ],
+              "posterior_truth": "43/485",
+              "optimal_risk": "43/485",
+              "optimal_risk_decimal": 0.088659793814433,
+              "stop_risk": "43/485",
+              "selected_action": "STOP",
+              "terminal_decision": "REJECT",
+              "children": []
+            },
+            {
+              "path": "ROOT/F=0/F=0/E=1",
+              "remaining_budget": 0,
+              "reach_probability": "97/2225",
+              "belief": [
+                "18/485",
+                "20/97",
+                "342/485",
+                "5/97"
+              ],
+              "posterior_truth": "367/485",
+              "optimal_risk": "2/5",
+              "optimal_risk_decimal": 0.4,
+              "stop_risk": "2/5",
+              "selected_action": "STOP",
+              "terminal_decision": "ABSTAIN",
+              "children": []
+            }
+          ]
+        },
+        {
+          "path": "ROOT/F=0/F=1",
+          "remaining_budget": 1,
+          "reach_probability": "4/25",
+          "belief": [
+            "9/178",
+            "5/178",
+            "72/89",
+            "10/89"
+          ],
+          "posterior_truth": "82/89",
+          "optimal_risk": "1347/3560",
+          "optimal_risk_decimal": 0.3783707865168539,
+          "stop_risk": "2/5",
+          "selected_action": "E",
+          "candidate_action_risks": {
+            "F": "177/445",
+            "E": "1347/3560"
+          },
+          "children": [
+            {
+              "path": "ROOT/F=0/F=1/E=0",
+              "remaining_budget": 0,
+              "reach_probability": "113/4450",
+              "belief": [
+                "171/565",
+                "10/113",
+                "144/565",
+                "40/113"
+              ],
+              "posterior_truth": "344/565",
+              "optimal_risk": "2/5",
+              "optimal_risk_decimal": 0.4,
+              "stop_risk": "2/5",
+              "selected_action": "STOP",
+              "terminal_decision": "ABSTAIN",
+              "children": []
+            },
+            {
+              "path": "ROOT/F=0/F=1/E=1",
+              "remaining_budget": 0,
+              "reach_probability": "599/4450",
+              "belief": [
+                "9/2995",
+                "10/599",
+                "2736/2995",
+                "40/599"
+              ],
+              "posterior_truth": "2936/2995",
+              "optimal_risk": "1121/2995",
+              "optimal_risk_decimal": 0.37429048414023375,
+              "stop_risk": "1121/2995",
+              "selected_action": "STOP",
+              "terminal_decision": "ACCEPT",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "ROOT/F=1",
+      "remaining_budget": 2,
+      "reach_probability": "67/89",
+      "belief": [
+        "9/670",
+        "1/134",
+        "288/335",
+        "8/67"
+      ],
+      "posterior_truth": "328/335",
+      "optimal_risk": "30293/268000",
+      "optimal_risk_decimal": 0.11303358208955223,
+      "stop_risk": "133/335",
+      "selected_action": "E",
+      "candidate_action_risks": {
+        "F": "8799/67000",
+        "E": "30293/268000"
+      },
+      "children": [
+        {
+          "path": "ROOT/F=1/E=0",
+          "remaining_budget": 1,
+          "reach_probability": "1597/17800",
+          "belief": [
+            "171/1597",
+            "50/1597",
+            "576/1597",
+            "800/1597"
+          ],
+          "posterior_truth": "1376/1597",
+          "optimal_risk": "2/5",
+          "optimal_risk_decimal": 0.4,
+          "stop_risk": "2/5",
+          "selected_action": "STOP",
+          "terminal_decision": "ABSTAIN",
+          "children": []
+        },
+        {
+          "path": "ROOT/F=1/E=1",
+          "remaining_budget": 1,
+          "reach_probability": "11803/17800",
+          "belief": [
+            "9/11803",
+            "50/11803",
+            "10944/11803",
+            "800/11803"
+          ],
+          "posterior_truth": "11744/11803",
+          "optimal_risk": "17517/236060",
+          "optimal_risk_decimal": 0.07420571041260697,
+          "stop_risk": "1121/11803",
+          "selected_action": "E",
+          "candidate_action_risks": {
+            "F": "1121/11803",
+            "E": "17517/236060"
+          },
+          "children": [
+            {
+              "path": "ROOT/F=1/E=1/E=0",
+              "remaining_budget": 0,
+              "reach_probability": "3923/71200",
+              "belief": [
+                "171/19615",
+                "100/3923",
+                "10944/19615",
+                "1600/3923"
+              ],
+              "posterior_truth": "18944/19615",
+              "optimal_risk": "2/5",
+              "optimal_risk_decimal": 0.4,
+              "stop_risk": "2/5",
+              "selected_action": "STOP",
+              "terminal_decision": "ABSTAIN",
+              "children": []
+            },
+            {
+              "path": "ROOT/F=1/E=1/E=1",
+              "remaining_budget": 0,
+              "reach_probability": "43289/71200",
+              "belief": [
+                "9/216445",
+                "100/43289",
+                "207936/216445",
+                "1600/43289"
+              ],
+              "posterior_truth": "215936/216445",
+              "optimal_risk": "9671/216445",
+              "optimal_risk_decimal": 0.044681096814433226,
+              "stop_risk": "9671/216445",
+              "selected_action": "STOP",
+              "terminal_decision": "ACCEPT",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

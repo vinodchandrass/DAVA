@@ -1,0 +1,7 @@
+dataset,from_horizon,to_horizon,verified_decreases,exact_disappearances,maximum_decrease
+development,2,3,11,11,-0.00943854415274463
+development,3,4,16,7,-0.027540337078651684
+development,4,5,27,12,-0.01360451768488746
+independent_sample,2,3,12,12,-0.014100526376665014
+independent_sample,3,4,66,60,-0.013676021739979415
+independent_sample,4,5,92,80,-0.02164836098618205

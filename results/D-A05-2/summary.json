@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "rows": 36000,
+  "development_graphs": 1200,
+  "robust_certification": false,
+  "policy": "myopic",
+  "runtime_seconds": 5.6537981033325195
+}

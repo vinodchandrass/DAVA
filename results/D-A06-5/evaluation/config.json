@@ -1,0 +1,11 @@
+{
+  "model": "qwen3:4b",
+  "networks": 96,
+  "mock": false,
+  "seed": 20261229,
+  "script": "30162a706c358288f4da99767763c42e36fed23077dca7589aec189854f9deae",
+  "benchmark": "3e6992973604e4f2d856af093244ecae4a3c30bea575f5a0ba6006d13a1f8cb6",
+  "calibration": "3284c266fd42e7492b9c3012fe4cb9cfa2643ab418a7be9eb609003ae29e5fa6",
+  "horizon": 3,
+  "particles_per_graph_truth": 32
+}

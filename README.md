@@ -2,14 +2,19 @@
 
 **Companion artifact for:** *When Is Evidence Ancestry Worth Acquiring? Dependency-Aware Verification under Limited Lookahead* (manuscript V1.1).  
 **Author:** Vinod Chandra S S, Department of Computer Science, University of Kerala, India.  
-**Artifact version:** 1.0.0
+**Artifact version:** 1.1.0 (expanded historical deposit; recovery incomplete)
 
 ## Scope
 
-DAVA studies when evidence ancestry is worth acquiring in sequential verification with limited lookahead. This repository contains an exact rational witness checker and selected aggregate results from the completed experiments. It is a limited reproducibility artifact, not a deployment-ready fact-checking system or an end-to-end replication package. The companion manuscript and Supplement V1.1 provide the formal model, proofs, protocols, reported comparisons, and limitations.
+DAVA studies when evidence ancestry is worth acquiring in sequential verification with limited lookahead. This repository contains the recovered historical experiment implementations and available numerical outputs, as well as an exact rational witness checker and the published aggregate tables. The evidence is substantially expanded, but full end-to-end reproduction remains conditional on recovering original missing files. The companion manuscript and Supplement V1.1 provide the formal model, proofs, protocols, reported comparisons, and limitations.
 
 - `proof/`: the original standard-library rational arithmetic checker and its saved output.
 - `aggregates/`: preserved aggregate CSV/JSON evidence, including matched-budget comparisons, protection and textual-network experiments, AVeriTeC gold-evidence replay, controlled-copy replay, and sensitivity results.
+- `experiments/`: 43 historical Python implementations (original bytes).
+- `results/` and `archived_results/`: available numerical result files; large files are compressed losslessly and can be restored with the supplied utility.
+- `figure_sources/`: five manuscript figure scripts, adapted to the repository layout.
+- `audit/`: experiment register, source pins, manuscript mapping, execution order and documented missing inputs.
+- [REPRODUCE.md](REPRODUCE.md): setup, figure reconstruction, and recovery instructions.
 - `manifest.json`: source archive provenance and SHA-256 checksums for the released files.
 - `verify_release.py`: offline integrity checking and optional exact-witness verification.
 - `RESULTS_INDEX.md`: mapping from released aggregate files to the reported experiments.
@@ -39,7 +44,7 @@ The zero-price forced-first risks imply the positive common acquisition cost bou
 
 The aggregate tables are archived observations, not independent repeated trials. Multiple horizons, policies, cost settings and controlled variants reuse underlying configurations or claims. The AVeriTeC replay uses gold evidence; it is not a measurement of open-web retrieval or a validated real-world ancestry controller. No directed natural-ancestry edge was independently verified, and the semantic preparation pilot did not yield accepted scenarios. Results must be interpreted with the sampling design and the negative findings in the paper.
 
-No claim-level inputs or predictions, original source text, human reviewer submissions, reviewer identifiers, private caches, generated rejected evidence, or historical private archives are distributed. The repository does not contain all empirical implementations, prepared corpora, model-response caches, or historical environments needed for full end-to-end reproduction. The source archive SHA-256 and member hashes are provenance references only; users cannot verify omitted bytes from this repository alone. The public artifact supports exact witness verification and inspection of the released aggregate evidence. It does not claim to independently reproduce the full empirical pipeline.
+No external claim-level inputs or predictions, original source text, human reviewer submissions, reviewer identifiers, private caches, generated rejected evidence, or historical private archives are distributed. Numerical outputs for the controlled/synthetic experiments are included where recovered. The public artifact supports exact witness verification, figure reconstruction, and inspection of archived numerical results. Full end-to-end reproduction remains blocked by missing frozen models, row-level grids, model-response caches, prepared corpora, historical dependency locks, and several audit scripts. See [the recovery register](audit/reproduction_gaps.csv). There is no claim of a successful independent empirical rerun.
 
 ## License and citation
 

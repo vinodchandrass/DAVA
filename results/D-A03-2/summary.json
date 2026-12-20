@@ -1,0 +1,25 @@
+{
+  "experiment": "D-A03.2",
+  "status": "PASS",
+  "input_evaluations": 12880,
+  "eligible_evaluations": 10304,
+  "eligible_horizons": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "positive_structural_cases": 452,
+  "screening_strategies": 6,
+  "screening_budgets": 8,
+  "horizon_screening_results": 384,
+  "aggregate_screening_results": 96,
+  "random_repeats": 100,
+  "random_evaluations": 6400,
+  "best_strategy_at_20_percent": "HCCS-05_logistic",
+  "best_gain_coverage_at_20_percent": 0.8964860523927168,
+  "fresh_external_validation": false,
+  "actual_planning_runtime_measured": false,
+  "operational_policy_evaluated": false,
+  "runtime_seconds": 4.162420300000122
+}

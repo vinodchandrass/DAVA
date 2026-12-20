@@ -1,0 +1,12 @@
+{
+  "seed": 20261212,
+  "random_configurations": 100000,
+  "boundary_cases": 27,
+  "maximum_factorisation_error": 2.220446049250313e-16,
+  "minimum_transformation_entry": 0.0003736245031012997,
+  "dominance_violations": 0,
+  "strict_factual_advantage": 36380,
+  "risk_ties": 63620,
+  "maximum_factual_advantage": 6.997004851997762,
+  "mean_factual_advantage": 0.31478325416785063
+}

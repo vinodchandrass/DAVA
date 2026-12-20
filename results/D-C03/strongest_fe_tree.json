@@ -1,0 +1,192 @@
+{
+  "path": "ROOT",
+  "remaining_budget": 3,
+  "planning_depth": 2,
+  "belief": [
+    "9/838",
+    "5/419",
+    "729/838",
+    "45/419"
+  ],
+  "reach_probability": "1",
+  "planned_risk": "17459/104750",
+  "realised_risk": "9803/104750",
+  "selected_action": "F",
+  "stop_risk": "2/5",
+  "children": [
+    {
+      "path": "ROOT/F=0",
+      "remaining_budget": 2,
+      "planning_depth": 2,
+      "belief": [
+        "36/895",
+        "8/179",
+        "729/895",
+        "18/179"
+      ],
+      "reach_probability": "179/838",
+      "planned_risk": "5122/22375",
+      "realised_risk": "5122/22375",
+      "selected_action": "F",
+      "stop_risk": "2/5",
+      "children": [
+        {
+          "path": "ROOT/F=0/F=0",
+          "remaining_budget": 1,
+          "planning_depth": 1,
+          "belief": [
+            "144/1123",
+            "160/1123",
+            "729/1123",
+            "90/1123"
+          ],
+          "reach_probability": "1123/20950",
+          "planned_risk": "2/5",
+          "realised_risk": "2/5",
+          "selected_action": "STOP",
+          "stop_risk": "2/5",
+          "children": []
+        },
+        {
+          "path": "ROOT/F=0/F=1",
+          "remaining_budget": 1,
+          "planning_depth": 1,
+          "belief": [
+            "9/838",
+            "5/419",
+            "729/838",
+            "45/419"
+          ],
+          "reach_probability": "4/25",
+          "planned_risk": "719/4190",
+          "realised_risk": "719/4190",
+          "selected_action": "F",
+          "stop_risk": "2/5",
+          "children": [
+            {
+              "path": "ROOT/F=0/F=1/F=0",
+              "remaining_budget": 0,
+              "planning_depth": 0,
+              "belief": [
+                "36/895",
+                "8/179",
+                "729/895",
+                "18/179"
+              ],
+              "reach_probability": "358/10475",
+              "planned_risk": "2/5",
+              "realised_risk": "2/5",
+              "selected_action": "STOP",
+              "stop_risk": "2/5",
+              "children": []
+            },
+            {
+              "path": "ROOT/F=0/F=1/F=1",
+              "remaining_budget": 0,
+              "planning_depth": 0,
+              "belief": [
+                "9/3295",
+                "2/659",
+                "2916/3295",
+                "72/659"
+              ],
+              "reach_probability": "1318/10475",
+              "planned_risk": "361/3295",
+              "realised_risk": "361/3295",
+              "selected_action": "STOP",
+              "stop_risk": "361/3295",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "ROOT/F=1",
+      "remaining_budget": 2,
+      "planning_depth": 2,
+      "belief": [
+        "9/3295",
+        "2/659",
+        "2916/3295",
+        "72/659"
+      ],
+      "reach_probability": "659/838",
+      "planned_risk": "4681/82375",
+      "realised_risk": "4681/82375",
+      "selected_action": "F",
+      "stop_risk": "361/3295",
+      "children": [
+        {
+          "path": "ROOT/F=1/F=0",
+          "remaining_budget": 1,
+          "planning_depth": 1,
+          "belief": [
+            "9/838",
+            "5/419",
+            "729/838",
+            "45/419"
+          ],
+          "reach_probability": "4/25",
+          "planned_risk": "719/4190",
+          "realised_risk": "719/4190",
+          "selected_action": "F",
+          "stop_risk": "2/5",
+          "children": [
+            {
+              "path": "ROOT/F=1/F=0/F=0",
+              "remaining_budget": 0,
+              "planning_depth": 0,
+              "belief": [
+                "36/895",
+                "8/179",
+                "729/895",
+                "18/179"
+              ],
+              "reach_probability": "358/10475",
+              "planned_risk": "2/5",
+              "realised_risk": "2/5",
+              "selected_action": "STOP",
+              "stop_risk": "2/5",
+              "children": []
+            },
+            {
+              "path": "ROOT/F=1/F=0/F=1",
+              "remaining_budget": 0,
+              "planning_depth": 0,
+              "belief": [
+                "9/3295",
+                "2/659",
+                "2916/3295",
+                "72/659"
+              ],
+              "reach_probability": "1318/10475",
+              "planned_risk": "361/3295",
+              "realised_risk": "361/3295",
+              "selected_action": "STOP",
+              "stop_risk": "361/3295",
+              "children": []
+            }
+          ]
+        },
+        {
+          "path": "ROOT/F=1/F=1",
+          "remaining_budget": 1,
+          "planning_depth": 1,
+          "belief": [
+            "9/13123",
+            "10/13123",
+            "11664/13123",
+            "1440/13123"
+          ],
+          "reach_probability": "13123/20950",
+          "planned_risk": "361/13123",
+          "realised_risk": "361/13123",
+          "selected_action": "STOP",
+          "stop_risk": "361/13123",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

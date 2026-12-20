@@ -1,0 +1,343 @@
+{
+  "status": "PASS execution",
+  "calibration": {
+    "labels": [
+      "CONTRADICT",
+      "SUPPORT",
+      "UNCLEAR",
+      "INVALID"
+    ],
+    "channel": [
+      [
+        0.975609756097561,
+        0.011976047904191617,
+        0.012658227848101266
+      ],
+      [
+        0.016260162601626018,
+        0.9760479041916168,
+        0.012658227848101266
+      ],
+      [
+        0.0040650406504065045,
+        0.005988023952095809,
+        0.9620253164556962
+      ],
+      [
+        0.0040650406504065045,
+        0.005988023952095809,
+        0.012658227848101266
+      ]
+    ],
+    "counts": [
+      [
+        240.0,
+        2.0,
+        1.0
+      ],
+      [
+        4.0,
+        163.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        76.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "reports": 480,
+    "accuracy": 0.9916666666666667,
+    "invalid": 0,
+    "edge_f1": 0.9511400651465798
+  },
+  "cross_model": [
+    {
+      "policy": "factual",
+      "llama_loss": 0.12130208333333332,
+      "qwen_loss": 0.10765625,
+      "gain": 0.013645833333333334,
+      "ci95": [
+        0.00015624999999999998,
+        0.03140755208333331
+      ]
+    },
+    {
+      "policy": "independent",
+      "llama_loss": 0.4781250000000001,
+      "qwen_loss": 0.38854166666666673,
+      "gain": 0.08958333333333333,
+      "ci95": [
+        -0.014609374999999989,
+        0.278125
+      ]
+    },
+    {
+      "policy": "joint_myopic",
+      "llama_loss": 0.1365625,
+      "qwen_loss": 0.124375,
+      "gain": 0.012187499999999999,
+      "ci95": [
+        0.002447916666666666,
+        0.024947916666666663
+      ]
+    },
+    {
+      "policy": "nominal",
+      "llama_loss": 0.11515625,
+      "qwen_loss": 0.11182291666666666,
+      "gain": 0.003333333333333334,
+      "ci95": [
+        -0.024687499999999998,
+        0.02802083333333334
+      ]
+    },
+    {
+      "policy": "paired",
+      "llama_loss": 0.11515625,
+      "qwen_loss": 0.10458333333333332,
+      "gain": 0.010572916666666668,
+      "ci95": [
+        -0.005470052083333332,
+        0.031041666666666662
+      ]
+    },
+    {
+      "policy": "rule_factual",
+      "llama_loss": 0.2915625,
+      "qwen_loss": 0.2915625,
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "policy": "separate",
+      "llama_loss": 0.12130208333333332,
+      "qwen_loss": 0.10765625,
+      "gain": 0.013645833333333334,
+      "ci95": [
+        0.00020833333333333324,
+        0.032135416666666666
+      ]
+    },
+    {
+      "policy": "static",
+      "llama_loss": 0.24895833333333336,
+      "qwen_loss": 0.23645833333333333,
+      "gain": 0.012500000000000011,
+      "ci95": [
+        -0.2562499999999999,
+        0.28541666666666665
+      ]
+    }
+  ],
+  "evaluation": {
+    "status": "PASS execution",
+    "mock": false,
+    "networks": 96,
+    "rows": 768,
+    "llm_batches": 584,
+    "matched_query_horizon_not_compute": true,
+    "synthetic_tools": true,
+    "particle_approximation": true,
+    "local_certificate_only": true,
+    "metrics": [
+      {
+        "policy": "factual",
+        "loss": 0.10765625,
+        "brier": 0.09370498554097816,
+        "calls": 1.1145833333333333,
+        "structural_calls": 0.0,
+        "certified": 0.0,
+        "rejected": 0.0,
+        "controller_seconds": 0.0004413302079531907,
+        "extraction_seconds": 87.71040602916553,
+        "input_tokens": 1256.9479166666667,
+        "output_tokens": 787.9479166666666
+      },
+      {
+        "policy": "independent",
+        "loss": 0.38854166666666673,
+        "brier": 0.12962819953622617,
+        "calls": 0.0,
+        "structural_calls": 0.0,
+        "certified": 0.0,
+        "rejected": 0.0,
+        "controller_seconds": 0.0004752250000213583,
+        "extraction_seconds": 87.71040602916553,
+        "input_tokens": 1256.9479166666667,
+        "output_tokens": 787.9479166666666
+      },
+      {
+        "policy": "joint_myopic",
+        "loss": 0.124375,
+        "brier": 0.1178429844887615,
+        "calls": 0.5,
+        "structural_calls": 0.0,
+        "certified": 0.0,
+        "rejected": 0.0,
+        "controller_seconds": 0.0007865458322460958,
+        "extraction_seconds": 87.71040602916553,
+        "input_tokens": 1256.9479166666667,
+        "output_tokens": 787.9479166666666
+      },
+      {
+        "policy": "nominal",
+        "loss": 0.11182291666666666,
+        "brier": 0.09590647507653229,
+        "calls": 1.1145833333333333,
+        "structural_calls": 0.03125,
+        "certified": 0.0,
+        "rejected": 0.0,
+        "controller_seconds": 0.007952166665745608,
+        "extraction_seconds": 87.71040602916553,
+        "input_tokens": 1256.9479166666667,
+        "output_tokens": 787.9479166666666
+      },
+      {
+        "policy": "paired",
+        "loss": 0.10458333333333332,
+        "brier": 0.08728544199308742,
+        "calls": 1.125,
+        "structural_calls": 0.010416666666666666,
+        "certified": 0.010416666666666666,
+        "rejected": 3.8020833333333335,
+        "controller_seconds": 0.007936419792107094,
+        "extraction_seconds": 87.71040602916553,
+        "input_tokens": 1256.9479166666667,
+        "output_tokens": 787.9479166666666
+      },
+      {
+        "policy": "rule_factual",
+        "loss": 0.2915625,
+        "brier": 0.10337896615689325,
+        "calls": 0.8125,
+        "structural_calls": 0.0,
+        "certified": 0.0,
+        "rejected": 0.0,
+        "controller_seconds": 0.00046169582977502915,
+        "extraction_seconds": 0.0,
+        "input_tokens": 0.0,
+        "output_tokens": 0.0
+      },
+      {
+        "policy": "separate",
+        "loss": 0.10765625,
+        "brier": 0.09370498554097816,
+        "calls": 1.1145833333333333,
+        "structural_calls": 0.0,
+        "certified": 0.0,
+        "rejected": 3.8125,
+        "controller_seconds": 0.008001688543420945,
+        "extraction_seconds": 87.71040602916553,
+        "input_tokens": 1256.9479166666667,
+        "output_tokens": 787.9479166666666
+      },
+      {
+        "policy": "static",
+        "loss": 0.23645833333333333,
+        "brier": 0.14434571411527738,
+        "calls": 0.0,
+        "structural_calls": 0.0,
+        "certified": 0.0,
+        "rejected": 0.0,
+        "controller_seconds": 5.45250025728213e-05,
+        "extraction_seconds": 87.71040602916553,
+        "input_tokens": 1256.9479166666667,
+        "output_tokens": 787.9479166666666
+      }
+    ],
+    "comparisons": [
+      {
+        "policy": "static",
+        "gain": -0.12880208333333332,
+        "ci95": [
+          -0.31948046874999997,
+          -0.017812500000000005
+        ],
+        "improved": 40,
+        "degraded": 12
+      },
+      {
+        "policy": "independent",
+        "gain": -0.2808854166666666,
+        "ci95": [
+          -0.6241210937499999,
+          -0.0014049479166666845
+        ],
+        "improved": 43,
+        "degraded": 10
+      },
+      {
+        "policy": "rule_factual",
+        "gain": -0.18390625000000005,
+        "ci95": [
+          -0.4615117187500001,
+          0.004427083333333331
+        ],
+        "improved": 18,
+        "degraded": 5
+      },
+      {
+        "policy": "factual",
+        "gain": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "degraded": 0
+      },
+      {
+        "policy": "joint_myopic",
+        "gain": -0.01671875,
+        "ci95": [
+          -0.03718880208333334,
+          -0.001041666666666667
+        ],
+        "improved": 30,
+        "degraded": 5
+      },
+      {
+        "policy": "nominal",
+        "gain": -0.0041666666666666675,
+        "ci95": [
+          -0.02171875,
+          0.00921875
+        ],
+        "improved": 1,
+        "degraded": 1
+      },
+      {
+        "policy": "separate",
+        "gain": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "improved": 0,
+        "degraded": 0
+      },
+      {
+        "policy": "paired",
+        "gain": 0.0030729166666666665,
+        "ci95": [
+          0.0,
+          0.00921875
+        ],
+        "improved": 1,
+        "degraded": 0
+      }
+    ],
+    "seconds": 8430.953939199448
+  },
+  "same_networks": true,
+  "matched_compute": false
+}

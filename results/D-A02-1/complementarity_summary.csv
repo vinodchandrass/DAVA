@@ -1,0 +1,3 @@
+dataset,unique_configurations,positive_SE_complementarity,zero_myopic_positive_SE,maximum_SE_complementarity,positive_adaptive_uplift,positive_structural_first_advantage
+development,576,120,97,0.13893258426966354,157,11
+independent_sample,2000,422,348,0.11388613526816407,545,12

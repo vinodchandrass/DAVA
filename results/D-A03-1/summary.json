@@ -1,0 +1,25 @@
+{
+  "experiment": "D-A03.1",
+  "status": "PASS",
+  "unique_configurations": 2576,
+  "total_evaluations": 12880,
+  "horizons": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "previous_evaluations_recovered": 5152,
+  "maximum_recovery_error": 0.0,
+  "oracle_dominance_violations": 0,
+  "oracle_monotonicity_violations": 0,
+  "horizon_one_positive_cases": 0,
+  "positive_structural_cases": 452,
+  "maximum_structural_gain": 0.028126404494381724,
+  "total_horizon_transitions": 10304,
+  "positive_to_zero_transitions": 182,
+  "decreasing_gain_transitions": 224,
+  "fresh_external_validation": false,
+  "runtime_seconds": 311.4746517999997
+}

@@ -1,0 +1,70 @@
+{
+  "status": "PASS execution",
+  "calibration_claims": 611,
+  "heldout_claims": 500,
+  "binary_claims": 427,
+  "rows": 12000,
+  "comparisons": [
+    {
+      "policy": "adaptive",
+      "gain": 0.00015222482435597542,
+      "ci95": [
+        -0.011194672131147535,
+        0.011124414519906322
+      ],
+      "improved": 172,
+      "degraded": 16
+    },
+    {
+      "policy": "document",
+      "gain": -0.0015456674473067883,
+      "ci95": [
+        -0.011920960187353625,
+        0.008525468384074928
+      ],
+      "improved": 80,
+      "degraded": 16
+    },
+    {
+      "policy": "domain",
+      "gain": -0.006334894613583135,
+      "ci95": [
+        -0.020175936768149876,
+        0.007014051522248244
+      ],
+      "improved": 123,
+      "degraded": 23
+    },
+    {
+      "policy": "independent",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "degraded": 0
+    },
+    {
+      "policy": "robust",
+      "gain": -0.02051522248243558,
+      "ci95": [
+        -0.0418972482435597,
+        -9.279859484777763e-05
+      ],
+      "improved": 279,
+      "degraded": 46
+    }
+  ],
+  "invalid_stances": 4,
+  "total_stances": 3051,
+  "extraction_seconds": 7165.13067469938,
+  "seconds": 4.5191826820373535,
+  "document_level_only": true,
+  "gold_evidence_replay": true,
+  "real_ancestry_validated": false,
+  "full_DAVA_controller": false,
+  "robust_one_step_sensitivity_not_certificate": true,
+  "matched_query_caps_not_compute": true,
+  "near_duplicate_sensitivity_pending": true
+}

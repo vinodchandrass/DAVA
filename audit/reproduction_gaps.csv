@@ -1,0 +1,12 @@
+experiment_or_source,recorded_field_or_requirement,missing_input_or_artifact,consequence
+D-A03-6A/summary.json,source_sha256,D-A03-5C/policy_grid.csv.gz,"Not in recovered results ZIP; a data-grid hash, not script hash."
+D-A06-3A/manifest.json,benchmark data hashes,Generated textual network inputs,Manifest present; full benchmark files not present.
+D-A06-3B / D-A06-4 / D-A06-5,raw extraction logs and historical caches,LLM responses / calibration caches,Summary/config/selected calibration and policy grids available; raw caches not recovered.
+D-A07-2A/manifest.json,source_hashes and output_hashes,AVeriTeC raw and prepared partitions,Pinned revision and digests recovered; original JSONL not present.
+D-A07-2C-2C/summary.json,input_sha256.evidence_pairs.csv,D-A07-2B/evidence_pairs.csv,Candidate pair corpus not present; reviewer templates and near-duplicate list present.
+D-A07-2C-2C / D-A07-2C-2D,audit code,leakage and endpoint-reconciliation scripts,Output tables recovered; scripts not recovered.
+D-A07-3-R1,threshold exclusion implementation,"exclusion script, exact mapping and resampling configuration",Aggregate CSV only; do not infer complete leakage resolution.
+D-A07-3-A08 / D-A07-4BC / D-A08-R1,cache,AVeriTeC stance cache and cache manifest bytes,Archived summaries/metrics and selected full grids present; no full cache.
+D-A08-R1/summary.json,full sensitivity policy grid,"187,500-row row-level output",Metrics and nonbinary table recovered; full grid not in archive.
+historical execution,environment,"exact conda/pip lock, hardware and runtime details",No original fully pinned dependency lock; model digests in configs where recorded.
+public release,permissions,source content / reviewer files,Private bundle only; review sharing rights and redaction before deposit.

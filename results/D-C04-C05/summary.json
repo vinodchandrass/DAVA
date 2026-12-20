@@ -1,0 +1,18 @@
+{
+  "arithmetic": "exact rational",
+  "unique_settings": 576,
+  "policy_configurations": 3456,
+  "joint_configurations": 1728,
+  "exact_joint_greedy_failures": 654,
+  "stopping_only_cases": 493,
+  "selection_only_cases": 44,
+  "mixed_failure_cases": 117,
+  "aggregate_stopping_share": 0.932846335859487,
+  "aggregate_selection_share": 0.06715366414051299,
+  "positive_complementarity_cases": 120,
+  "zero_myopic_positive_complementarity": 97,
+  "maximum_complementarity": 0.13893258426966293,
+  "oracle_numerical_matches": 1728,
+  "greedy_numerical_matches": 1728,
+  "greedy_numerical_mismatches": 0
+}

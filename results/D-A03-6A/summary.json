@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "configurations": 2000,
+  "matched_settings": 40000,
+  "protected_evaluations": 480000,
+  "protected_degradation_cases": 0,
+  "maximum_protected_harm": 0.0,
+  "frozen_integrity": true,
+  "source_sha256": "f1eab32b2ad0b6c7b422fb58626320c3b14d6adc112c4fdf8d9a38297211e549",
+  "nominal_only": true,
+  "posthoc_exact_reference": true,
+  "certification_cost_measured": false,
+  "certification_budget_enforced": false,
+  "runtime_seconds": 12.634801100000914
+}

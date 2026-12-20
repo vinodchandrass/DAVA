@@ -1,0 +1,8 @@
+{
+  "model": "llama3.2:3b",
+  "networks": 24,
+  "batch": 4,
+  "seed": 20261227,
+  "script": "9e363fc7c16edcb9aa9346ec865e35f01ab4912d5ecab4f01e77ce6d20090efc",
+  "benchmark": "3e6992973604e4f2d856af093244ecae4a3c30bea575f5a0ba6006d13a1f8cb6"
+}

@@ -1,0 +1,10 @@
+{
+  "configurations": 460800,
+  "structural_preferred": 31383,
+  "factual_preferred": 167539,
+  "stop_preferred": 261875,
+  "ties": 3,
+  "maximum_structural_evsi": 0.3033374155247577,
+  "maximum_joint_gain": 0.3033374155247577,
+  "mean_joint_gain": 0.0026349435484345897
+}

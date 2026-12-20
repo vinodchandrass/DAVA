@@ -1,0 +1,19 @@
+These archived members are deliberately excluded from public distribution.
+D-A07-2A/evidence_issues.json
+D-A07-2A/excluded_invalid_records.json
+D-A07-2A/excluded_train_overlap.json
+D-A07-2B/calibration_reviewer_A.csv
+D-A07-2B/calibration_reviewer_B.csv
+D-A07-2B/development_reviewer_A.csv
+D-A07-2B/development_reviewer_B.csv
+D-A07-2B/heldout_reviewer_A.csv
+D-A07-2B/heldout_reviewer_B.csv
+D-A07-2B/near_duplicate_candidates.csv
+D-A07-2C-2C/all_leakage_candidates.csv
+D-A07-2C-2C/heldout_leakage_candidates.csv
+D-A07-2C-2C/heldout_sample_affected.csv
+D-A07-2C-2C/high_similarity_candidates.csv
+D-A07-2C-2D/endpoint_reconciliation.csv
+D-A07-2C-2D/nonexact_endpoints.csv
+D-A07-3-A08/policy_grid.csv
+D-A07-4BC/policy_grid.csv

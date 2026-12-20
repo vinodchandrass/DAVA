@@ -1,0 +1,231 @@
+{
+  "status": "PASS execution",
+  "mock": false,
+  "rows": 7200,
+  "claims": 100,
+  "comparisons": [
+    {
+      "budget": 1,
+      "policy": "dedup",
+      "gain": -0.003099999999999995,
+      "ci95": [
+        -0.009683333333333327,
+        0.003200000000000004
+      ]
+    },
+    {
+      "budget": 1,
+      "policy": "factual",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "budget": 1,
+      "policy": "independent",
+      "gain": 0.00456666666666667,
+      "ci95": [
+        -0.01583458333333333,
+        0.022
+      ]
+    },
+    {
+      "budget": 1,
+      "policy": "joint_greedy",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "budget": 1,
+      "policy": "joint_lookahead",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "budget": 1,
+      "policy": "oracle",
+      "gain": -0.004333333333333336,
+      "ci95": [
+        -0.027333333333333334,
+        0.016999999999999994
+      ]
+    },
+    {
+      "budget": 1,
+      "policy": "static",
+      "gain": 0.00023333333333333845,
+      "ci95": [
+        -0.017751666666666662,
+        0.017467499999999993
+      ]
+    },
+    {
+      "budget": 1,
+      "policy": "structural",
+      "gain": 0.00023333333333333845,
+      "ci95": [
+        -0.017751666666666662,
+        0.017467499999999993
+      ]
+    },
+    {
+      "budget": 2,
+      "policy": "dedup",
+      "gain": -0.005650000000000008,
+      "ci95": [
+        -0.012716666666666671,
+        0.002183749999999984
+      ]
+    },
+    {
+      "budget": 2,
+      "policy": "factual",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "budget": 2,
+      "policy": "independent",
+      "gain": 0.012016666666666658,
+      "ci95": [
+        -0.008150000000000011,
+        0.03076749999999999
+      ]
+    },
+    {
+      "budget": 2,
+      "policy": "joint_greedy",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "budget": 2,
+      "policy": "joint_lookahead",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "budget": 2,
+      "policy": "oracle",
+      "gain": -0.0022166666666666667,
+      "ci95": [
+        -0.009500416666666667,
+        0.005333333333333331
+      ]
+    },
+    {
+      "budget": 2,
+      "policy": "static",
+      "gain": 0.002350000000000001,
+      "ci95": [
+        -0.02838583333333333,
+        0.03310166666666665
+      ]
+    },
+    {
+      "budget": 2,
+      "policy": "structural",
+      "gain": 0.002350000000000001,
+      "ci95": [
+        -0.02838583333333333,
+        0.03310166666666665
+      ]
+    },
+    {
+      "budget": 3,
+      "policy": "dedup",
+      "gain": -0.010450000000000006,
+      "ci95": [
+        -0.011416666666666679,
+        -0.009450000000000007
+      ]
+    },
+    {
+      "budget": 3,
+      "policy": "factual",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "budget": 3,
+      "policy": "independent",
+      "gain": 0.0015499999999999926,
+      "ci95": [
+        -0.02051833333333334,
+        0.021718333333333298
+      ]
+    },
+    {
+      "budget": 3,
+      "policy": "joint_greedy",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "budget": 3,
+      "policy": "joint_lookahead",
+      "gain": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "budget": 3,
+      "policy": "oracle",
+      "gain": 0.0023166666666666618,
+      "ci95": [
+        0.0016999999999999925,
+        0.0029833333333333283
+      ]
+    },
+    {
+      "budget": 3,
+      "policy": "static",
+      "gain": 0.006883333333333332,
+      "ci95": [
+        -0.024967500000000004,
+        0.03995
+      ]
+    },
+    {
+      "budget": 3,
+      "policy": "structural",
+      "gain": 0.006883333333333332,
+      "ci95": [
+        -0.024967500000000004,
+        0.03995
+      ]
+    }
+  ],
+  "full_DAVA": false,
+  "local_certificate": false,
+  "controlled_family_replay": true,
+  "oracle_privileged": true,
+  "initial_report_free": true,
+  "root_independence_working_assumption": true,
+  "cache_replay_not_live": true
+}

@@ -1,0 +1,15 @@
+{
+  "experiment": "D-A01.1",
+  "status": "PASS",
+  "configurations": 1728,
+  "positive_structural_cases": 31,
+  "positive_prevalence": 0.017939814814814815,
+  "maximum_structural_gain": 0.028126404494381724,
+  "mean_structural_gain": 8.698330699406044e-05,
+  "maximum_truth_posterior_error": 0.0,
+  "maximum_ancestry_posterior_error": 0.0,
+  "maximum_normalisation_error": 1.1102230246251565e-16,
+  "predictor_count": 8,
+  "independent_test_evaluation": false,
+  "analysis_type": "exploratory"
+}

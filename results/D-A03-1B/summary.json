@@ -1,0 +1,16 @@
+{
+  "experiment": "D-A03.1B",
+  "status": "PASS",
+  "audited_configurations": 200,
+  "exact_decreasing_transitions": 224,
+  "disappearances_at_tolerance": 182,
+  "exact_zero_disappearances": 182,
+  "audited_reappearance_configurations": 90,
+  "exact_identity_violations": 0,
+  "exact_oracle_dominance_violations": 0,
+  "maximum_float_recovery_error": 3.662868619525028e-15,
+  "strongest_decrease": -0.027540337078651684,
+  "strongest_decrease_exact": "-245109/8900000",
+  "verified_decision_trees": 4,
+  "runtime_seconds": 31.3391287000004
+}

@@ -6,10 +6,10 @@ authors:
   - given-names: "Vinod Chandra"
     family-names: "S S"
     affiliation: "Department of Computer Science, University of Kerala, India"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-20"
 repository-code: "https://github.com/vinodchandrass/DAVA"
-abstract: "Exact rational witness checker and selected aggregate evidence accompanying the manuscript When Is Evidence Ancestry Worth Acquiring? Dependency-Aware Verification under Limited Lookahead."
+abstract: "Recovered historical implementations, available numerical outputs, exact rational witness checker, and figure sources accompanying the manuscript When Is Evidence Ancestry Worth Acquiring? Dependency-Aware Verification under Limited Lookahead."
 keywords:
   - evidence ancestry
   - sequential verification

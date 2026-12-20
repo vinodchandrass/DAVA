@@ -1,0 +1,41 @@
+{
+  "status": "PASS construction",
+  "seed": 20261219,
+  "counts": {
+    "development": {
+      "chain": 100,
+      "shared": 100,
+      "mixed": 100
+    },
+    "calibration": {
+      "chain": 100,
+      "shared": 100,
+      "mixed": 100
+    },
+    "heldout": {
+      "chain": 100,
+      "shared": 100,
+      "mixed": 100
+    }
+  },
+  "unique_claims": 300,
+  "files": {
+    "development_observations.jsonl": "a864905e0e4660eabbc5a727b658ffcaa9da751ca3090959b35c99bfbb3bd239",
+    "development_ground_truth.jsonl": "e358c75f3f55371b61a8d82d402700db97ec4574cf50d626ccdd9fef7be8e2fd",
+    "calibration_observations.jsonl": "26e88b5a1ccadb0d74a0ab4e6616ce860b54e8aa2fefc3c90949fd190ef622a9",
+    "calibration_ground_truth.jsonl": "7deb5d736bac2467a5a65a78db6ea5f266442ea908b0a3c13345d186349821ef",
+    "heldout_observations.jsonl": "646fd87290f19e5d3d2ec72b8c35dab25fe95ccccbe1e66deb87bea404027e32",
+    "heldout_ground_truth.jsonl": "f7f70fb265d1cdff81387704b50d893c1a23ccd0db9715ca5a06e1d57f28d4f4"
+  },
+  "input_hashes": {
+    "development": "9646c94a18f317559e62f3b1910400559a720727fab50a5147f781874b79f066",
+    "calibration": "f804d4bed64072f3b18deceb7e245a43172c08bb730574df6e3aec3155768d9e",
+    "heldout": "72d02046697b012295aab573f957d563462397852c50cacb2d9b7d62af7881f5"
+  },
+  "script_sha256": "a682113e15ea71e2c251d8eb1699978da71d57bb210a7f2742d404acf7d9898f",
+  "controlled_exact_copy": true,
+  "natural_ancestry_validated": false,
+  "root_independence_verified": false,
+  "semantic_leakage_resolved": false,
+  "policy_evaluation": false
+}

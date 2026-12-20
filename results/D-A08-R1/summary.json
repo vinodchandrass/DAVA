@@ -1,0 +1,13 @@
+{
+  "status": "PASS execution",
+  "rows": 187500,
+  "binary_claims": 427,
+  "original_replay_rows": 7500,
+  "original_replay_verified": true,
+  "new_llm_calls": 0,
+  "posthoc_exploratory": true,
+  "document_level_only": true,
+  "seconds": 23.74810260000004,
+  "script_sha256": "6d1473da982bf2b07ac23557de6c5a030b4ecd514d37e7fe11c319dac8e4a242",
+  "cache_manifest_sha256": "be89333a786af91fb623d4a5215cfcfb4dc47ec604c90ab70d603e9a07278a65"
+}

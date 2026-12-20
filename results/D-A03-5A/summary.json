@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "configurations": 2000,
+  "score_evaluations": 8000,
+  "threshold_comparisons": 24000,
+  "gate_mismatches": 0,
+  "max_score_error": 5.329070518200751e-15,
+  "frozen_integrity": true,
+  "timing_replicates": 56,
+  "median_speedup_by_horizon": {
+    "2": 274.53759567762273,
+    "3": 261.23444676409184,
+    "4": 162.77631191037736,
+    "5": 165.15293099718798
+  },
+  "end_to_end_speedup_established": false
+}

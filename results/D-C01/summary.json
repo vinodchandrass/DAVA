@@ -1,0 +1,24 @@
+{
+  "arithmetic": "exact rational",
+  "initial_belief": [
+    "9/178",
+    "5/178",
+    "72/89",
+    "10/89"
+  ],
+  "configurations": 12,
+  "strict_separation_cases": 3,
+  "horizon": 3,
+  "false_acceptance_loss": "19",
+  "abstention_loss": "2/5",
+  "fe_risk_exact": "59429/356000",
+  "joint_risk_exact": "6177/44500",
+  "gain_exact": "10013/356000",
+  "gain_decimal": 0.028126404494382022,
+  "relative_gain": 0.16848676572043952,
+  "fe_first": "F",
+  "joint_first": "S",
+  "fe_tree_probability_mass": "1",
+  "joint_tree_probability_mass": "1",
+  "tree_risk_verification": "PASS"
+}

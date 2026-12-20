@@ -1,0 +1,49 @@
+identifier,evidence_location,archived_member_count,source_script_or_status,scope,reproduction_status
+D-A01-1,archives/DAVA_D-A08-R2.zip,4,D_A01_1_ancestry_diagnostics.py,Controlled parameter/oracle and planner diagnostics,Archived evidence; historical execution not rerun
+D-A01-2,archives/DAVA_D-A08-R2.zip,6,D_A01_2_multivariate_diagnostics.py,Controlled parameter/oracle and planner diagnostics,Archived evidence; historical execution not rerun
+D-A01-3,archives/DAVA_D-A08-R2.zip,4,D_A01_3_independent_validation.py,Controlled parameter/oracle and planner diagnostics,Archived evidence; historical execution not rerun
+D-A02-1,archives/DAVA_D-A08-R2.zip,4,D_A02_1_complementarity_diagnostics.py,Controlled parameter/oracle and planner diagnostics,Archived evidence; historical execution not rerun
+D-A03-1,archives/DAVA_D-A08-R2.zip,8,D_A03_1_extended_horizon.py,Controlled parameter/oracle and planner diagnostics,Archived evidence; historical execution not rerun
+D-A03-1B,archives/DAVA_D-A08-R2.zip,7,D_A03_1B_exact_horizon_counterexamples.py,Controlled parameter/oracle and planner diagnostics,Archived evidence; historical execution not rerun
+D-A03-2,archives/DAVA_D-A08-R2.zip,6,D_A03_2_horizon_conditioned_screening.py,Controlled parameter/oracle and planner diagnostics,Archived evidence; historical execution not rerun
+D-A03-3,archives/DAVA_D-A08-R2.zip,7,D_A03_3_fixed_threshold_validation.py,Controlled parameter/oracle and planner diagnostics,Archived evidence; historical execution not rerun
+D-A03-4,archives/DAVA_D-A08-R2.zip,7,D_A03_4_adaptive_planning.py,Controlled parameter/oracle and planner diagnostics,Archived evidence; historical execution not rerun
+D-A03-5A,archives/DAVA_D-A08-R2.zip,5,D_A03_5A_optimized_inference.py,Controlled parameter/oracle and planner diagnostics,Archived evidence; historical execution not rerun
+D-A03-5B,archives/DAVA_D-A08-R2.zip,4,D_A03_5B_optimized_planning.py,Controlled parameter/oracle and planner diagnostics,Archived evidence; historical execution not rerun
+D-A03-5C,archives/DAVA_D-A08-R2.zip,4,D_A03_5C_matched_budgets.py,Controlled parameter/oracle and planner diagnostics,Archived evidence; historical execution not rerun
+D-A03-6A,archives/DAVA_D-A08-R2.zip,3,D_A03_6A_nominal_protection.py,Controlled parameter/oracle and planner diagnostics,Archived evidence; historical execution not rerun
+D-A04,archives/DAVA_D-A08-R2.zip,2,D_A04_robust_acquisition.py,Finite model-ensemble study,Archived evidence; historical execution not rerun
+D-A05-1,archives/DAVA_D-A08-R2.zip,2,D_A05_1_network_generator.py,Synthetic report networks,Archived evidence; historical execution not rerun
+D-A05-2,archives/DAVA_D-A08-R2.zip,2,D_A05_2_concealed_acquisition.py,Synthetic report networks,Archived evidence; historical execution not rerun
+D-A05-3,archives/DAVA_D-A08-R2.zip,2,D_A05_3_integrated.py,Synthetic report networks,Archived evidence; historical execution not rerun
+D-A05-3-pilot,archives/DAVA_D-A08-R2.zip,2,D_A05_3_integrated.py (candidate association; pilot version unverified),Synthetic report networks,Archived evidence; historical execution not rerun
+D-A06-2-pilot,archives/DAVA_D-A08-R2.zip,2,D_A06_2_llm_agent_pilot.py,Synthetic tools / actual LLM extraction where specified; not live external retrieval,Archived evidence; historical execution not rerun
+D-A06-3A,archives/DAVA_D-A08-R2.zip,1,D_A06_3A_textual_benchmark.py,Synthetic tools / actual LLM extraction where specified; not live external retrieval,Archived evidence; historical execution not rerun
+D-A06-3B-pilot,archives/DAVA_D-A08-R2.zip,3,D_A06_3B_extraction_calibration.py,Synthetic tools / actual LLM extraction where specified; not live external retrieval,Archived evidence; historical execution not rerun
+D-A06-3B-R1,archives/DAVA_D-A08-R2.zip,3,D_A06_3B_R1_corrected.py,Synthetic tools / actual LLM extraction where specified; not live external retrieval,Archived evidence; historical execution not rerun
+D-A06-3C,archives/DAVA_D-A08-R2.zip,2,D_A06_3C_structural_certification.py,Synthetic tools / actual LLM extraction where specified; not live external retrieval,Archived evidence; historical execution not rerun
+D-A06-4,archives/DAVA_D-A08-R2.zip,3,D_A06_4_integrated_evaluation.py,Synthetic tools / actual LLM extraction where specified; not live external retrieval,Archived evidence; historical execution not rerun
+D-A06-5,archives/DAVA_D-A08-R2.zip,7,D_A06_5_cross_model.py,Synthetic tools / actual LLM extraction where specified; not live external retrieval,Archived evidence; historical execution not rerun
+D-A07-2A,archives/DAVA_D-A08-R2.zip,4,D_A07_2A_R1_corpus_preparation.py (manifest matched),Corpus preparation or feasibility / identifiers; natural ancestry unverified,Archived evidence; historical execution not rerun
+D-A07-2B,archives/DAVA_D-A08-R2.zip,8,D_A07_2B_ancestry_candidates.py,Corpus preparation or feasibility / identifiers; natural ancestry unverified,Archived evidence; historical execution not rerun
+D-A07-2C-2C,archives/DAVA_D-A08-R2.zip,5,not recovered,Corpus preparation or feasibility / identifiers; natural ancestry unverified,Archived evidence; historical execution not rerun
+D-A07-2C-2D,archives/DAVA_D-A08-R2.zip,3,not recovered,Corpus preparation or feasibility / identifiers; natural ancestry unverified,Archived evidence; historical execution not rerun
+D-A07-3-A08,archives/DAVA_D-A08-R2.zip,6,D_A07_3_A08_external.py,Restricted AVeriTeC gold-evidence replay,Archived evidence; historical execution not rerun
+D-A07-4A,archives/DAVA_D-A08-R2.zip,1,D_A07_4A_traceable_benchmark.py,"Controlled exact-copy construction, no policy evaluation",Archived evidence; historical execution not rerun
+D-A07-4BC,archives/DAVA_D-A08-R2.zip,3,D_A07_4BC_policy_replay.py,Restricted constructed-family replay; zero structural calls,Archived evidence; historical execution not rerun
+D-A07-4D,archives/DAVA_D-A08-R2.zip,2,D_A07_4D_semantic_prepare.py; D_A07_4D_semantic_prepare_R1.py (versions preserved; executed version not fully pinned),Semantic preparation pilot; no accepted scenarios or policy evaluation,Archived evidence; historical execution not rerun
+D-A08-R1,archives/DAVA_D-A08-R2.zip,3,D_A08_R1_cost_sensitivity.py,Post-hoc sensitivity; same claims,Archived evidence; historical execution not rerun
+D-C01,archives/DAVA_D-A08-R2.zip,4,D_C01_exact_separation.py,Controlled exact or model-based theoretical evidence,Archived evidence; historical execution not rerun
+D-C03,archives/DAVA_D-A08-R2.zip,4,D_C03_exact_degradation.py,Controlled exact or model-based theoretical evidence,Archived evidence; historical execution not rerun
+D-C04-C05,archives/DAVA_D-A08-R2.zip,7,D_C04_C05_exact_decomposition.py,Controlled exact or model-based theoretical evidence,Archived evidence; historical execution not rerun
+D-P01,archives/DAVA_D-A08-R2.zip,2,D_P01_exact_posterior.py,Controlled exact or model-based theoretical evidence,Archived evidence; historical execution not rerun
+D-P02,archives/DAVA_D-A08-R2.zip,2,D_P02_nonidentifiability.py,Controlled exact or model-based theoretical evidence,Archived evidence; historical execution not rerun
+D-P03,archives/DAVA_D-A08-R2.zip,4,D_P03_structural_value.py,Controlled exact or model-based theoretical evidence,Archived evidence; historical execution not rerun
+D-P03B,archives/DAVA_D-A08-R2.zip,1,D_P03B_blackwell_dominance.py,Controlled exact or model-based theoretical evidence,Archived evidence; historical execution not rerun
+D-P04,archives/DAVA_D-A08-R2.zip,5,D_P04_sequential_oracle.py,Controlled exact or model-based theoretical evidence,Archived evidence; historical execution not rerun
+D-P05,archives/DAVA_D-A08-R2.zip,6,D_P05_greedy_complementarity.py,Controlled exact or model-based theoretical evidence,Archived evidence; historical execution not rerun
+D-P06,archives/DAVA_D-A08-R2.zip,3,D_P06_limited_lookahead.py,Controlled exact or model-based theoretical evidence,Archived evidence; historical execution not rerun
+D-A07.2C annotation completion,archives/D_A07_2C_annotation_package.zip; private_review/,,protocol and returned CSVs,No verified ancestry; paired submissions byte-identical,Private provenance only
+D-A07.3-R1,archives/DAVA_D-A07-3-R1_results.csv,1,not recovered,Archived candidate-exclusion sensitivity; not leakage resolution,Aggregate table only
+D-A08-R2,archives/DAVA_D-A08-R2.zip,173,archive consolidation,"Recovery, not a new experiment",CRC and inventory verified
+M03,verification/DAVA_M03_exact_results.json,1,verification/DAVA_M03_exact_verification.py,Exact proof witnesses,Executable standard-library verification

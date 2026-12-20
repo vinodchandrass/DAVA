@@ -1,0 +1,14 @@
+claim_group,experiment,source_member_or_bundle_path,interpretation_limit
+Theorem witness and exact table (tab:witness),M03; D-P02; D-C01; D-C03; D-A03.1B,verification/DAVA_M03_exact_results.json; D-A03-1B/strongest_counterexample.json,Rational identities verified; theorem assumptions in manuscript
+Positive structural gain counts (tab:prevalence),D-A01.1; D-A01.3,D-A01-1/horizon_summary.csv; D-A01-3/horizon_summary.csv,Synthetic prevalence only
+Screening ranking and recovery,D-A01.2; D-A01.3,D-A01-2/model_performance.csv; D-A01-3/independent_model_performance.csv; D-A01-3/independent_screening_performance.csv,Independent within original synthetic ranges
+Horizon decreases / disappearances,D-A03.1B,D-A03-1B/summary.json; D-A03-1B/exact_transition_summary.csv,Selected audited configurations
+State cap comparison (tab:budget),D-A03.5B; D-A03.5C,D-A03-5B/summary.json; D-A03-5C/aggregate_summary.csv; D-A03-5C/paired_comparisons.csv,Per-decision state cap; not matched wall-clock
+Finite-ensemble baseline protection,D-A04; D-A05.3,D-A04/summary.csv; D-A04/summary.json; D-A05-3/summary.csv,"Conditional model-specific checks, not distribution-free"
+Extraction feasibility and LLM comparison (tab:llm),D-A06.3B-R1; D-A06.4; D-A06.5,D-A06-3B-R1/summary.json; D-A06-4/summary.json; D-A06-5/evaluation/summary.json; D-A06-5/summary.json,Same synthetic networks; paired CIs include zero; no live tools
+Corpus partition and gold replay (tab:external),D-A07.2A; D-A07.3-A08,D-A07-2A/manifest.json; D-A07-3-A08/metrics.csv; D-A07-3-A08/summary.json; D-A07-3-A08/policy_grid.csv,427 binary claims; no loss superiority/noninferiority
+Candidate exclusion sensitivity (tab:sens in supplement),D-A07.3-R1,archives/DAVA_D-A07-3-R1_results.csv,Archived estimates only; intervals for other comparators differ from primary replay
+Annotation and partition feasibility,D-A07.2B; D-A07.2C,D-A07-2B/summary.json; D-A07-2C-2C/summary.json; D-A07-2C-2D/summary.json; archives/D_A07_2C_annotation_package.zip; private_review/,"No reliable independent agreement, no natural ancestry truth"
+Controlled family replay (tab:copy_replay; supplement tab:copy),D-A07.4A; D-A07.4BC,archives/DAVA_D-A07-4A.zip; D-A07-4BC/metrics.csv; D-A07-4BC/policy_grid.csv; D-A07-4BC/summary.json,No structural calls; known family comparator privileged
+Semantic feasibility,D-A07.4D,D-A07-4D/semantic/development/summary.json; archives/rejected.jsonl,0/90 accepted; no semantic policy evaluation
+Decision-loss sensitivity,D-A08-R1,D-A08-R1/metrics.csv; D-A08-R1/summary.json; D-A08-R1/nonbinary.csv,Post-hoc repeated same claims; all-abstain gain not improved verification

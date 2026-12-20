@@ -1,0 +1,17 @@
+{
+  "experiment": "D-A01.3",
+  "status": "PASS",
+  "development_rows": 1152,
+  "independent_parameter_groups": 2000,
+  "independent_evaluations": 4000,
+  "positive_cases": 78,
+  "positive_prevalence": 0.0195,
+  "mean_structural_gain": 8.600404488149996e-05,
+  "maximum_structural_gain": 0.014100526376665534,
+  "reference_recovery": true,
+  "oracle_dominance_violations": 0,
+  "test_data_used_for_training": false,
+  "validation_type": "independent_within_range_synthetic",
+  "seed": 20261214,
+  "runtime_seconds": 11.795839199999591
+}

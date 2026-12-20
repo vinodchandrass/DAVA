@@ -1,0 +1,11 @@
+{
+  "configurations": 2880,
+  "unique_settings": 576,
+  "policies": 8,
+  "policy_evaluations": 23040,
+  "D_P04_crosscheck_cases": 1728,
+  "oracle_dominance_violations": 0,
+  "maximum_oracle_structural_gain": 0.028126404494381724,
+  "maximum_L2_structural_gain": 0.009957303370786708,
+  "maximum_L3_structural_gain": 0.028126404494381724
+}

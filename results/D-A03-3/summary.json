@@ -1,0 +1,20 @@
+{
+  "experiment": "D-A03.3",
+  "status": "PASS",
+  "training_configurations": 576,
+  "calibration_configurations": 2000,
+  "fresh_test_configurations": 2000,
+  "fresh_oracle_evaluations": 8000,
+  "fresh_positive_cases": 348,
+  "frozen_thresholds": 48,
+  "frozen_artifact_integrity": true,
+  "test_parameter_overlap": 0,
+  "test_training": false,
+  "test_threshold_adjustment": false,
+  "mean_available_structural_gain": 0.00012489786074495405,
+  "maximum_structural_gain": 0.019017598658528923,
+  "mean_full_diagnostic_ms": 0.2529218499939816,
+  "mean_logistic_inference_ms": 0.5149207250002519,
+  "mean_oracle_ms_per_configuration": 19.072404549995554,
+  "runtime_seconds": 45.53657459999977
+}

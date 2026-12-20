@@ -1,0 +1,15 @@
+{
+  "experiment": "D-A02.1",
+  "status": "PASS",
+  "development_evaluations": 1152,
+  "independent_sample_evaluations": 4000,
+  "total_evaluations": 5152,
+  "unique_diagnostic_configurations": 2576,
+  "positive_structural_cases": 109,
+  "mathematical_diagnostics": 8,
+  "exact_reference_recovery": true,
+  "maximum_order_error": 2.858824288409778e-15,
+  "maximum_two_step_recovery_error": 1.0269562977782698e-15,
+  "fresh_external_validation": false,
+  "runtime_seconds": 2.4965072999998483
+}

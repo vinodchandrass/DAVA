@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "configurations": 2000,
+  "policy_evaluations": 80000,
+  "gate_checks": 69062,
+  "gate_mismatches": 0,
+  "max_score_error": 5.329070518200751e-15,
+  "depth2_speedup": 1.732524746640741,
+  "depth3_speedup": 1.6297524415029134,
+  "frozen_integrity": true,
+  "runtime_seconds": 392.1900891000005
+}

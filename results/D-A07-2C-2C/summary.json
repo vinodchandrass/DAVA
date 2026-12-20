@@ -1,0 +1,29 @@
+{
+  "experiment": "D-A07.2C.2C",
+  "status": "CANDIDATE_AUDIT_COMPLETE",
+  "candidate_count": 140,
+  "heldout_candidates": 23,
+  "heldout_sample_candidate_count": 5,
+  "high_similarity_candidates": 34,
+  "unmatched_candidate_records": 53,
+  "priority_distribution": {
+    "STANDARD": 38,
+    "HIGH": 30,
+    "MEDIUM": 68,
+    "VERY_HIGH": 4
+  },
+  "affected_sample_pairs": {
+    "calibration": 5,
+    "development": 4,
+    "heldout": 5
+  },
+  "semantic_leakage_validated": false,
+  "original_files_modified": false,
+  "input_sha256": {
+    "evidence_pairs.csv": "db80189b7aef41813eecdb982bdd4f85c7cc63c1f3234adfafe27ccf39dcddfe",
+    "near_duplicate_candidates.csv": "cf4f5f503684e9957f1c64dfcb483a2b37507dc091d4d7eb37f6caa8f01f8280",
+    "calibration_reviewer_A.csv": "658a786e9af269d50a3a087f34fb56f2e1c78eb78c0ffb68bdc2dc85f9e75fba",
+    "development_reviewer_A.csv": "add001c07ce7f2000e437f1ade87111f677bf3eb4d1eed60701524ada03986a1",
+    "heldout_reviewer_A.csv": "74fc1beccd76e99df7687ca97705ac867bb43b7b31637d274760eb6ef2570083"
+  }
+}

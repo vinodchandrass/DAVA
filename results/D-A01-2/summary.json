@@ -1,0 +1,15 @@
+{
+  "experiment": "D-A01.2",
+  "status": "PASS",
+  "configurations": 1152,
+  "unique_groups": 576,
+  "positive_cases": 31,
+  "positive_prevalence": 0.026909722222222224,
+  "models": 6,
+  "folds": 5,
+  "group_leakage": false,
+  "external_validation": false,
+  "analysis_type": "exploratory_grouped_cv",
+  "best_oof_ap_model": "M04_interaction_logistic",
+  "best_oof_ap": 0.3378953931067489
+}

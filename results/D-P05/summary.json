@@ -1,0 +1,13 @@
+{
+  "configurations": 1728,
+  "unique_parameter_settings": 576,
+  "greedy_joint_failure_cases": 654,
+  "maximum_greedy_joint_regret": 0.21316650000000073,
+  "mean_greedy_joint_regret": 0.01910096959015832,
+  "positive_complementarity_cases": 120,
+  "zero_myopic_positive_complementarity": 97,
+  "maximum_complementarity": 0.13893258426966354,
+  "missed_structural_first_cases": 22,
+  "greedy_joint_worse_than_greedy_fe": 0,
+  "oracle_dominance_violations": 0
+}

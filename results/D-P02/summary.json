@@ -1,0 +1,11 @@
+{
+  "world_A_accuracy": 0.8,
+  "world_A_shared_probability": 0.0,
+  "world_B_accuracy": 0.6,
+  "world_B_shared_probability": 0.33333333333333337,
+  "total_variation_distance": 5.551115123125783e-17,
+  "maximum_posterior_gap": 0.2941176470588236,
+  "pointwise_minimax_error_lower_bound": 0.1470588235294118,
+  "acceptance_threshold": 0.8,
+  "decision_disagreement_probability": 0.3400000000000001
+}

@@ -1,0 +1,53 @@
+{
+  "status": "PASS execution",
+  "mock": false,
+  "cases": 16,
+  "rows": 112,
+  "actual_llm_calls": 16,
+  "invalid_stances": 0,
+  "certified_actions": 1,
+  "rejected_candidates": 95,
+  "local_certificate_only": true,
+  "synthetic_tools": true,
+  "representative": false,
+  "matched_query_horizon_not_compute": true,
+  "calibration_sha256": "5f53be63976065fd196f0f048bc0b265487e435374d88833a681c66c90b2a73a",
+  "metrics": [
+    {
+      "policy": "static",
+      "mean_loss": 0.275,
+      "structural_calls": 0
+    },
+    {
+      "policy": "factual",
+      "mean_loss": 0.11187500000000002,
+      "structural_calls": 0
+    },
+    {
+      "policy": "joint",
+      "mean_loss": 0.08750000000000001,
+      "structural_calls": 2
+    },
+    {
+      "policy": "nominal",
+      "mean_loss": 0.08750000000000001,
+      "structural_calls": 2
+    },
+    {
+      "policy": "separate",
+      "mean_loss": 0.11187500000000002,
+      "structural_calls": 0
+    },
+    {
+      "policy": "paired",
+      "mean_loss": 0.08718750000000001,
+      "structural_calls": 1
+    },
+    {
+      "policy": "known_ancestry",
+      "mean_loss": 0.0740625,
+      "structural_calls": 0
+    }
+  ],
+  "seconds": 63.484877824783325
+}

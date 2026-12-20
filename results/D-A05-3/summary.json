@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "rows": 24000,
+  "certified_actions": 205,
+  "ensemble_models": 3,
+  "seed": 20261223,
+  "continuous_certification": false,
+  "matched_horizon_not_compute": true,
+  "runtime_seconds": 892.5115375518799
+}
