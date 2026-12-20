@@ -1,0 +1,131 @@
+{
+  "status": "author_approved_limited_release",
+  "archive_sha256": "6f795c45bae3ffc3dd88eb7e906a47b088b6869fa6aee34dec43df29eb6069cf",
+  "entries": [
+    {
+      "file": "aggregates/D-A01-1/horizon_summary.csv",
+      "source_member": "D-A01-1/horizon_summary.csv",
+      "sha256": "ae9b72f21665887c0844051f501558a9417413818fd8441918aaff75939ede67",
+      "rows": 3
+    },
+    {
+      "file": "aggregates/D-A01-3/horizon_summary.csv",
+      "source_member": "D-A01-3/horizon_summary.csv",
+      "sha256": "d2b521ed8805b1f2c1d3088ab60d3b2aed46a62ff9520453e0954aa97b07dc2a",
+      "rows": 2
+    },
+    {
+      "file": "aggregates/D-A01-3/independent_model_performance.csv",
+      "source_member": "D-A01-3/independent_model_performance.csv",
+      "sha256": "4fdd8ab2fd32af563a29f549bea510a04904d4c224e375773d358b21dc1d8ac3",
+      "rows": 15
+    },
+    {
+      "file": "aggregates/D-A01-3/independent_screening_performance.csv",
+      "source_member": "D-A01-3/independent_screening_performance.csv",
+      "sha256": "7a290ff104c6a72c8b48e139bb6284672734d669421fc9bf4c77789f93fb0412",
+      "rows": 25
+    },
+    {
+      "file": "aggregates/D-A03-5C/aggregate_summary.csv",
+      "source_member": "D-A03-5C/aggregate_summary.csv",
+      "sha256": "f047e6363ab00546d8c45dad05c089e04f08525b7dc4577ff471adf4be2b445e",
+      "rows": 20
+    },
+    {
+      "file": "aggregates/D-A03-5C/horizon_summary.csv",
+      "source_member": "D-A03-5C/horizon_summary.csv",
+      "sha256": "8e6aec780c96fb891d7223ccaff49c46763962062e041ca64c3f3a92aa09b550",
+      "rows": 80
+    },
+    {
+      "file": "aggregates/D-A04/summary.csv",
+      "source_member": "D-A04/summary.csv",
+      "sha256": "9bf336672417d326b17ecffd17b6479991955d5948744b219fe784d0bd206563",
+      "rows": 24
+    },
+    {
+      "file": "aggregates/D-A05-3/summary.csv",
+      "source_member": "D-A05-3/summary.csv",
+      "sha256": "97c5e8d205a453d0844b453f6a7465db5b42df1252155eab497a6168bf1865b6",
+      "rows": 10
+    },
+    {
+      "file": "aggregates/D-A07-3-A08/metrics.csv",
+      "source_member": "D-A07-3-A08/metrics.csv",
+      "sha256": "7d80e687ad2361244260a4a541a2481d9eeba0e1fb41a95be03b418641351c22",
+      "rows": 24
+    },
+    {
+      "file": "aggregates/D-A07-4BC/metrics.csv",
+      "source_member": "D-A07-4BC/metrics.csv",
+      "sha256": "aaf552eaf70d406042dc61c6b04d9a2ea754dfce9041c78e98a2798291ee5fba",
+      "rows": 24
+    },
+    {
+      "file": "aggregates/D-A08-R1/metrics.csv",
+      "source_member": "D-A08-R1/metrics.csv",
+      "sha256": "1570255ef4417e331018d5e08bf7e73367cb6e293b39c155e029c837ad3d6b38",
+      "rows": 375
+    },
+    {
+      "file": "aggregates/D-A06-4/selected_aggregate.json",
+      "source_member": "D-A06-4/summary.json",
+      "source_sha256": "10911daa004b131cf9163edeb77ee7027d8dbc8a1c78093e1e082f223b06367a",
+      "sha256": "cca215ab375b1db1d02aeb1152c10b8dd145673db8d9f5915f2b6470768e7f90",
+      "transformation": "select aggregate keys only"
+    },
+    {
+      "file": "aggregates/D-A06-5/evaluation/selected_aggregate.json",
+      "source_member": "D-A06-5/evaluation/summary.json",
+      "source_sha256": "f89171fa43255d2c62ebe2e6e09c92f0b8b31800bd56b18c40a5e1595d3a39d0",
+      "sha256": "896c3055ae9d3132d6fe3cecbb6745e4bc21bc321c9ae165a3d34bb6e6c891c9",
+      "transformation": "select aggregate keys only"
+    },
+    {
+      "file": "aggregates/M09_1_reviewed_decision_counts.csv",
+      "sha256": "ed7c7649f964aea8271de7ad1f08db25fc2f5036586361e6fada7d505f98e208",
+      "source": "M09.1 reviewed descriptive counts",
+      "source_member_hashes": {
+        "D-A07-3-A08/policy_grid.csv": "a5f6db466e3f826da332fc514445a1b733854252e5d069039d440d3e9bde0324",
+        "D-A07-4BC/policy_grid.csv": "ce095cd4e46d7cdc84b45a89c9bf67d747c104bb8f951ca83ff113b7b40beadf",
+        "D-A06-4/policy_grid.csv": "b056d22a960434c9bdd0c73804f4c34a81c003f18f61e854aa4db6568837124b",
+        "D-A06-5/evaluation/policy_grid.csv": "ea3b4e57ae583e21e74c6dc3249c480f740381b5272378141c1e2174adf1ef8a"
+      }
+    }
+  ],
+  "files": {
+    ".gitattributes": "63608322943f0daf9bc86d88163c551e187b68bf21a3bbafe488b47e1aa59073",
+    ".gitignore": "22bc478fc0eb97818e8c2efd9a6c8f9dce55490bdd8074a3f2b6b8653c5c12d5",
+    "CITATION.cff": "87572786d989790826ffd06884f364ac1a2f200852880e2eaef48b2135e9f536",
+    "DATA_LICENSE.md": "47e008322ddbdcf7fb7c7d3a01b831bac87af3d2b1bfc8179a60253013aef049",
+    "LICENSE": "9987c40483bfe2a69e04ef619a3857a73f29d23964732d0e114d6ba4ac15f43c",
+    "LICENSE-CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "README.md": "aa04daed4efe1a8f6027447d875231032a0d2f0be957fdc92e4d2af3e66b8c22",
+    "RESULTS_INDEX.md": "c4c11ff34fa3a2a5439c1163eb204fd3ed3641a6515b1a741cbab5397e6eb531",
+    "aggregates/D-A01-1/horizon_summary.csv": "ae9b72f21665887c0844051f501558a9417413818fd8441918aaff75939ede67",
+    "aggregates/D-A01-3/horizon_summary.csv": "d2b521ed8805b1f2c1d3088ab60d3b2aed46a62ff9520453e0954aa97b07dc2a",
+    "aggregates/D-A01-3/independent_model_performance.csv": "4fdd8ab2fd32af563a29f549bea510a04904d4c224e375773d358b21dc1d8ac3",
+    "aggregates/D-A01-3/independent_screening_performance.csv": "7a290ff104c6a72c8b48e139bb6284672734d669421fc9bf4c77789f93fb0412",
+    "aggregates/D-A03-5C/aggregate_summary.csv": "f047e6363ab00546d8c45dad05c089e04f08525b7dc4577ff471adf4be2b445e",
+    "aggregates/D-A03-5C/horizon_summary.csv": "8e6aec780c96fb891d7223ccaff49c46763962062e041ca64c3f3a92aa09b550",
+    "aggregates/D-A04/summary.csv": "9bf336672417d326b17ecffd17b6479991955d5948744b219fe784d0bd206563",
+    "aggregates/D-A05-3/summary.csv": "97c5e8d205a453d0844b453f6a7465db5b42df1252155eab497a6168bf1865b6",
+    "aggregates/D-A06-4/selected_aggregate.json": "cca215ab375b1db1d02aeb1152c10b8dd145673db8d9f5915f2b6470768e7f90",
+    "aggregates/D-A06-5/evaluation/selected_aggregate.json": "896c3055ae9d3132d6fe3cecbb6745e4bc21bc321c9ae165a3d34bb6e6c891c9",
+    "aggregates/D-A07-3-A08/metrics.csv": "7d80e687ad2361244260a4a541a2481d9eeba0e1fb41a95be03b418641351c22",
+    "aggregates/D-A07-4BC/metrics.csv": "aaf552eaf70d406042dc61c6b04d9a2ea754dfce9041c78e98a2798291ee5fba",
+    "aggregates/D-A08-R1/metrics.csv": "1570255ef4417e331018d5e08bf7e73367cb6e293b39c155e029c837ad3d6b38",
+    "aggregates/M09_1_reviewed_decision_counts.csv": "ed7c7649f964aea8271de7ad1f08db25fc2f5036586361e6fada7d505f98e208",
+    "proof/DAVA_M03_exact_results.json": "68227aef743b0dd2fef003ea45e6fc7da8bed0cfcaf51adae547befd3ced4371",
+    "proof/DAVA_M03_exact_verification.py": "cd35412dd0b7cd8e604c3686203e6439e2609b01a9bd26f397cca50793ae8cf3",
+    "verify_release.py": "62bbac26c2ea45d4fa898e34f14983be53dd234d279da5baa74b0dc20bf93d09"
+  },
+  "artifact_version": "1.0.0",
+  "manuscript_version": "1.1",
+  "repository": "https://github.com/vinodchandrass/DAVA",
+  "license_scope": {
+    "code_and_documentation": "MIT",
+    "author_owned_aggregate_and_saved_numerical_results": "CC-BY-4.0"
+  }
+}
