@@ -1,5 +1,5 @@
 {
-  "status": "expanded_author_approved_historical_deposit_incomplete_recovery",
+  "status": "recovery_verified_controlled_payload_pending_transfer",
   "archive_sha256": "6f795c45bae3ffc3dd88eb7e906a47b088b6869fa6aee34dec43df29eb6069cf",
   "entries": [
     {
@@ -97,12 +97,15 @@
   "files": {
     ".gitattributes": "63608322943f0daf9bc86d88163c551e187b68bf21a3bbafe488b47e1aa59073",
     ".gitignore": "51310ef18661a66b70a30ba585ad8fe92d98ac60bff611849a2e68e50944787e",
-    "CITATION.cff": "dd953f49ce0d54a26a64ecc7eeed199f190d46e3575bd51fd840b623e4c09cce",
-    "DATA_LICENSE.md": "a5bb01f972797d91d558a89a9731128881fea47fbe0575d370582cfdfeaa5dfb",
+    "CITATION.cff": "53a3dd7728e227cbf6b277d55cddded3034bdb82784b0b99aa313e31cb7ac774",
+    "DATA_LICENSE.md": "b35ad961e77d2c274dc18c894bdcc76319919091821853b98955fa774c519f52",
+    "D_A07_2C_2C_leakage_audit.py": "438f593a0ff04206f4e59c8428066db60ef3a93d7b73720c0a14c88e60776353",
+    "D_A07_2C_2D_identifier_audit.py": "d1f78eb8c32c07773ad0e6c1f56022b14321a4643593371037a8414bd10b6e89",
     "LICENSE": "9987c40483bfe2a69e04ef619a3857a73f29d23964732d0e114d6ba4ac15f43c",
     "LICENSE-CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
-    "README.md": "92882aa5739ed24f8ff1b8c7b1f1e46e9bd235175ee7c26ae9a977437c3c5059",
-    "REPRODUCE.md": "17673e7b65a628f8d61d025a2a22f96554380ca6222ba8fbc70f87657691b0d0",
+    "M09.11_RECOVERY.md": "62de0e86cc63188c94946778dc3674d8ea3966c0fd59dacccd2d39c01a431a2b",
+    "README.md": "d176459325bc1bf30006949f7780e890b182059bb72fa2aa29676d875cac04ef",
+    "REPRODUCE.md": "56815b48047bc7c5a73bca2c3a821ad814265d70d8affc763a2221e68ba3ab16",
     "RESULTS_INDEX.md": "c4c11ff34fa3a2a5439c1163eb204fd3ed3641a6515b1a741cbab5397e6eb531",
     "aggregates/D-A01-1/horizon_summary.csv": "ae9b72f21665887c0844051f501558a9417413818fd8441918aaff75939ede67",
     "aggregates/D-A01-3/horizon_summary.csv": "d2b521ed8805b1f2c1d3088ab60d3b2aed46a62ff9520453e0954aa97b07dc2a",
@@ -138,10 +141,13 @@
     "archived_results/D-P05/greedy_comparison.csv.zip": "3489d7d204144f72030385b0031945661e76a0c7b5a46b948b112edb6b73aaec",
     "archived_results/D-P05/greedy_failure_cases.csv.zip": "278da82f5af681b75bd0069ca8d2b5d2d6e18e6f1b06c71c9c2003eb12b6a9cc",
     "audit/archived_result_inventory.csv": "cc076a1a097c362eb0fa64c3002c5c3c1b6263cc7350a25f541d40c2c0fbaf10",
-    "audit/execution_order.csv": "4af4d706fc1dbbd14d4eefa2c4acdb455ce4aec76872560bb07f6e375a58c474",
+    "audit/execution_order.csv": "b1a3c7d6ebcd1ec9df3f48b4f1f149637c79a2367200db9c0f8bf27e44979c7e",
     "audit/experiment_register.csv": "ab2483eab540279063aedb72876a865bdefa98c9f179bcfa012b37b76acca2e0",
     "audit/manuscript_claim_map.csv": "e5e3caae87db92ee8b2dde8fff7723f071facec83c049e6a645ce55c33fa744a",
+    "audit/public_recovery_allowlist.json": "306be4992a3aa9f2703dbdc06feaad0f43e8bcbb751a8f72d6ffa93ffb66140c",
     "audit/recorded_source_hashes.csv": "0c083e04eb381659b74ef848704d8b202de8b6c6fafa63e1dafb09ccf1b72a53",
+    "audit/recovery_experiment_status.csv": "399e89bd3e672d4af56d8aa5d91b451c9a69c917a1ccb159f747df43b7f45f50",
+    "audit/recovery_verification.json": "9d23389fcab973a1b5e05c09a6e80590c7b68104ef732ffb256ec17dbb64998a",
     "audit/reproduction_gaps.csv": "074c410c4aecf91a665dd1bf4ddbe03bb9597b409fd5de96fde2cba87ad5db8c",
     "audit/restricted_members.txt": "272c9f012f6e24b869b133ec631e31d65e22b2e4f4671f3d5ba6905ed6e105e2",
     "audit/source_inventory.csv": "62a2af47a899ffa730ff6ffd21ec5d700147d25b3f20dc3c1c2f5f2cbcfa0d5c",
@@ -332,18 +338,22 @@
     "results/D-P06/policy_summary.csv": "febb26b9f700d7042f4ff5dcbe818bbb173a4071cb8914acc414d324a4c0eafb",
     "results/D-P06/structural_gain_summary.csv": "0fa2d64ecd096941091ea639988a29caca2f57ba153e73744f81a1cbf22ae276",
     "results/D-P06/summary.json": "e8bf9ceab423388ef17a24b62c1ccfe5e4cd95eb4bf545f693569c25f7e6e470",
+    "tools/audit_recovered_archive.py": "ca2e4e7e48ec1316c5dd947e870c506518915a4c122804b3c9823821fbb9ba1c",
     "tools/collect_original_artifacts.py": "177af2a9e4816321eb63bc4e459bac750ef65d686c0bebc22875b752449f86bd",
     "tools/restore_archived_results.py": "d656f09da9aac9f69f46bbde2adbd427fc84a21b9207d5ed2bade8b98a3cc8a6",
+    "tools/stage_public_recovery.py": "8210544c09cf0594134829d9db6afb449f688d8ecebd4307608677ded3aa0c32",
     "verify_release.py": "62bbac26c2ea45d4fa898e34f14983be53dd234d279da5baa74b0dc20bf93d09"
   },
-  "artifact_version": "1.1.0",
+  "artifact_version": "1.2.0",
   "manuscript_version": "1.1",
   "repository": "https://github.com/vinodchandrass/DAVA",
   "license_scope": {
     "code_and_documentation": "MIT",
     "author_owned_aggregate_and_saved_numerical_results": "CC-BY-4.0"
   },
-  "historical_scripts": 43,
+  "historical_scripts": 45,
   "archived_result_members": 154,
-  "full_empirical_reproduction_verified": false
+  "full_empirical_reproduction_verified": false,
+  "recovered_private_files_verified": 1700,
+  "saved_output_tables_reconciled": 13
 }

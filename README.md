@@ -2,7 +2,7 @@
 
 **Companion artifact for:** *When Is Evidence Ancestry Worth Acquiring? Dependency-Aware Verification under Limited Lookahead* (manuscript V1.1).  
 **Author:** Vinod Chandra S S, Department of Computer Science, University of Kerala, India.  
-**Artifact version:** 1.1.0 (expanded historical deposit; recovery incomplete)
+**Artifact version:** 1.2.0 (recovery verified; recovered controlled payload pending publication)
 
 ## Scope
 
@@ -10,10 +10,11 @@ DAVA studies when evidence ancestry is worth acquiring in sequential verificatio
 
 - `proof/`: the original standard-library rational arithmetic checker and its saved output.
 - `aggregates/`: preserved aggregate CSV/JSON evidence, including matched-budget comparisons, protection and textual-network experiments, AVeriTeC gold-evidence replay, controlled-copy replay, and sensitivity results.
-- `experiments/`: 43 historical Python implementations (original bytes).
+- `experiments/`: 45 historical Python implementations (original bytes).
 - `results/` and `archived_results/`: available numerical result files; large files are compressed losslessly and can be restored with the supplied utility.
 - `figure_sources/`: five manuscript figure scripts, adapted to the repository layout.
 - `audit/`: experiment register, source pins, manuscript mapping, execution order and documented missing inputs.
+- [M09.11_RECOVERY.md](M09.11_RECOVERY.md): recovery verification, 13 saved-output reconciliations, remaining limits and controlled-data publication.
 - [REPRODUCE.md](REPRODUCE.md): setup, figure reconstruction, and recovery instructions.
 - `manifest.json`: source archive provenance and SHA-256 checksums for the released files.
 - `verify_release.py`: offline integrity checking and optional exact-witness verification.
@@ -44,7 +45,7 @@ The zero-price forced-first risks imply the positive common acquisition cost bou
 
 The aggregate tables are archived observations, not independent repeated trials. Multiple horizons, policies, cost settings and controlled variants reuse underlying configurations or claims. The AVeriTeC replay uses gold evidence; it is not a measurement of open-web retrieval or a validated real-world ancestry controller. No directed natural-ancestry edge was independently verified, and the semantic preparation pilot did not yield accepted scenarios. Results must be interpreted with the sampling design and the negative findings in the paper.
 
-No external claim-level inputs or predictions, original source text, human reviewer submissions, reviewer identifiers, private caches, generated rejected evidence, or historical private archives are distributed. Numerical outputs for the controlled/synthetic experiments are included where recovered. The public artifact supports exact witness verification, figure reconstruction, and inspection of archived numerical results. Full end-to-end reproduction remains blocked by missing frozen models, row-level grids, model-response caches, prepared corpora, historical dependency locks, and several audit scripts. See [the recovery register](audit/reproduction_gaps.csv). There is no claim of a successful independent empirical rerun.
+No external claim-level inputs or predictions, original source text, human reviewer submissions, reviewer identifiers, private caches, generated rejected evidence, or historical private archives are distributed. Numerical outputs for the controlled/synthetic experiments are included where recovered. The public artifact supports exact witness verification, figure reconstruction, and inspection of archived numerical results. Original frozen models, grids, corpora and caches were subsequently recovered and verified. Public controlled/synthetic payload transfer is documented in [the recovery report](M09.11_RECOVERY.md); restricted external data remain private. The historical D-A07.3-R1 sensitivity implementation and exact original execution environment remain unverified. There is no claim of a successful independent empirical rerun.
 
 ## License and citation
 

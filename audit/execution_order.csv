@@ -36,8 +36,8 @@ D-A06-4,D_A06_4_integrated_evaluation.py,D-A05-2; D-A06-3A; D-A06-3B-R1; Ollama,
 D-A06-5,D_A06_5_cross_model.py,D-A06-3A; D-A06-4; Ollama,python experiments/D_A06_5_cross_model.py,Historical execution not rerun; restore required files first
 D-A07-2A,D_A07_2A_R1_corpus_preparation.py,AVeriTeC pinned revision,python experiments/D_A07_2A_R1_corpus_preparation.py,Historical execution not rerun; restore required files first
 D-A07-2B,D_A07_2B_ancestry_candidates.py,D-A07-2A,python experiments/D_A07_2B_ancestry_candidates.py,Historical execution not rerun; restore required files first
-D-A07-2C-2C,MISSING,D-A07-2B,,Original code not recovered; no executable command claimed
-D-A07-2C-2D,MISSING,D-A07-2C-2C,,Original code not recovered; no executable command claimed
+D-A07-2C-2C,D_A07_2C_2C_leakage_audit.py,D-A07-2B,python D_A07_2C_2C_leakage_audit.py,"Recovered original; hard-coded D:\DAVA path, adapt in independent working copy; restricted inputs."
+D-A07-2C-2D,D_A07_2C_2D_identifier_audit.py,D-A07-2C-2C,python D_A07_2C_2D_identifier_audit.py,"Recovered original; hard-coded D:\DAVA path, adapt in independent working copy; restricted inputs."
 D-A07-3-A08,D_A07_3_A08_external.py,D-A07-2A; Ollama; stance cache,python experiments/D_A07_3_A08_external.py --model llama3.2:3b,Historical execution not rerun; restore required files first
 D-A07-3-R1,MISSING,D-A07-3-A08; exclusion mapping,,Original code not recovered; no executable command claimed
 D-A07-4A,D_A07_4A_traceable_benchmark.py,D-A07-2A,python experiments/D_A07_4A_traceable_benchmark.py --per-split 100,Historical execution not rerun; restore required files first

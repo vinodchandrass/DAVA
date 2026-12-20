@@ -1,0 +1,49 @@
+experiment,collected_result_folder_members,recovery_status,qualification
+D-A01-1,4,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A01-2,6,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A01-3,5,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A02-1,5,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A03-1,9,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A03-1B,7,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A03-2,8,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A03-3,10,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A03-4,9,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A03-5A,5,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A03-5B,5,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A03-5C,6,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A03-6A,4,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A04,3,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A05-1,9,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A05-2,3,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A05-3,3,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A05-3-pilot,3,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A06-2-pilot,3,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A06-3A,7,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A06-3B-pilot,5,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A06-3B-R1,5,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A06-3C,3,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A06-4,4,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A06-5,9,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A07-2A,7,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A07-2B,9,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A07-2C-2C,5,ORIGINAL_RESULT_FOLDER_RECOVERED,Original audit script also recovered; hard-coded historical D:\DAVA path. Source/evidence restricted.
+D-A07-2C-2D,3,ORIGINAL_RESULT_FOLDER_RECOVERED,Original audit script also recovered; hard-coded historical D:\DAVA path. Source/evidence restricted.
+D-A07-3-A08,1117,ORIGINAL_RESULT_FOLDER_RECOVERED,External stance cache complete and hash-verified; saved aggregates independently reconciled. Restricted input/row data.
+D-A07-4A,7,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A07-4BC,3,ORIGINAL_RESULT_FOLDER_RECOVERED,External stance cache complete and hash-verified; saved aggregates independently reconciled. Restricted input/row data.
+D-A07-4D,317,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A08-R1,4,ORIGINAL_RESULT_FOLDER_RECOVERED,External stance cache complete and hash-verified; saved aggregates independently reconciled. Restricted input/row data.
+D-C01,4,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-C03,4,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-C04-C05,7,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-P01,2,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-P02,2,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-P03,5,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-P03B,2,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-P04,5,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-P05,6,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-P06,4,ORIGINAL_RESULT_FOLDER_RECOVERED,Archive verified; not independently rerun.
+D-A07.2C annotation completion,0,PRIVATE_RECORDS_PRESERVED,No independent validated natural ancestry labels; unchanged negative finding.
+D-A07.3-R1,0,AGGREGATE_ONLY_ORIGINAL_SCRIPT_NOT_RECOVERED,"Original exclusion mapping, invocation and resampling configuration not recovered."
+D-A08-R2,0,ARCHIVAL_CONSOLIDATION,Not an experiment.
+M03,0,EXACT_WITNESS_VERIFIED,Standard-library exact rational checker.

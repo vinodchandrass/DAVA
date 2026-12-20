@@ -1,6 +1,6 @@
 # Experimental reproduction guide
 
-The expanded distribution contains the unmodified historical Python implementations, the original available numerical outputs, frozen configuration metadata, figure sources, and manuscript-to-experiment mapping. It does not claim that every historical run can yet be reproduced. The missing files are recorded in `audit/reproduction_gaps.csv`; the earlier archival register is in `audit/experiment_register.csv`. All historical code is located under `experiments/`. Where a historical SHA-256 was recorded, compare it with `audit/source_inventory.csv` and `audit/recorded_source_hashes.csv`.
+The expanded distribution contains the unmodified historical Python implementations, the original available numerical outputs, frozen configuration metadata, figure sources, and manuscript-to-experiment mapping. It does not claim that every historical run can yet be reproduced. The earlier missing files were recorded in `audit/reproduction_gaps.csv`; see `M09.11_RECOVERY.md` for the superseding recovery results; the earlier archival register is in `audit/experiment_register.csv`. All historical code is located under `experiments/`. Where a historical SHA-256 was recorded, compare it with `audit/source_inventory.csv` and `audit/recorded_source_hashes.csv`.
 
 ## 1. Check the deposit without rerunning any experiments
 
@@ -59,4 +59,4 @@ PNG outputs use 600 DPI; PDF outputs are vector-based. Figure paths were adapted
 
 The author can collect the original local project with `tools/collect_original_artifacts.py`. This copies only the DAVA experiment scripts, named results folders, known AVeriTeC source files, environment specification files and current runtime metadata. It does not run an experiment, download a model, alter the project or upload anything. It produces a **private** archive; it is not appropriate for public GitHub distribution. Raw evidence and reviewer materials require separate rights and access decisions.
 
-Complete experiment-level reproducibility remains pending recovery and verification of missing inputs, historical caches, original execution environment evidence and historical audit scripts. Independent reruns are not reported as completed.
+The subsequent recovery verification matched the original frozen inputs, external caches, and original audit scripts where available. The D-A07.3-R1 original exclusion workflow and historical execution environment are still unresolved; restricted external inputs and caches are not part of the public distribution. Independent empirical reruns are not reported as completed.
