@@ -2,7 +2,7 @@
 
 **Companion artifact for:** *When Is Evidence Ancestry Worth Acquiring? Dependency-Aware Verification under Limited Lookahead* (manuscript V1.1).  
 **Author:** Vinod Chandra S S, Department of Computer Science, University of Kerala, India.  
-**Artifact version:** 1.2.0 (recovery verified; recovered controlled payload pending publication)
+**Artifact version:** 1.3.0 (recovery verified; recovered controlled payload included)
 
 ## Scope
 

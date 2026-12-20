@@ -1,0 +1,40 @@
+{
+  "status": "CURRENT_ENVIRONMENT_NOT_HISTORICAL_LOCK",
+  "expected_conda_environment_active": true,
+  "python": "3.11.18",
+  "platform": "Windows",
+  "dependencies": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2",
+    "Pillow": "13.0.0",
+    "threadpoolctl": "3.8.0",
+    "python-dateutil": "4.0.0",
+    "pytz": null,
+    "tzdata": "2026.6",
+    "contourpy": "1.3.3",
+    "cycler": "0.12.1",
+    "fonttools": "4.69.1",
+    "kiwisolver": "1.5.1",
+    "packaging": "26.3",
+    "pyparsing": "3.3.3",
+    "six": null
+  },
+  "ollama_model_manifest_evidence": {
+    "qwen3:4b": {
+      "historical_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+      "current_manifest_sha256": "31d9857b5705086d352d4d6db04e86c5d0f6a2b5d59a4dc7ce5cdb271ccf9141",
+      "manifest_match": false,
+      "model_blobs_verified": false
+    },
+    "llama3.2:3b": {
+      "historical_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "current_manifest_sha256": "a52a4a87c5affc63e344f4974f75bcc5b478b40e641df57d0f40941dfc406c94",
+      "manifest_match": false,
+      "model_blobs_verified": false
+    }
+  }
+}

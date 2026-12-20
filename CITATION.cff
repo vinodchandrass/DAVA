@@ -1,4 +1,4 @@
-cff-version: 1.2.0
+cff-version: 1.3.0
 message: "If you use this research artifact, please cite it and the companion article when its bibliographic details are available."
 title: "DAVA: Dependency-Aware Verification under Limited Lookahead — reproducibility artifact"
 type: software
@@ -6,7 +6,7 @@ authors:
   - given-names: "Vinod Chandra"
     family-names: "S S"
     affiliation: "Department of Computer Science, University of Kerala, India"
-version: "1.2.0"
+version: "1.3.0"
 date-released: "2026-12-21"
 repository-code: "https://github.com/vinodchandrass/DAVA"
 abstract: "Recovered historical implementations, available numerical outputs, exact rational witness checker, and figure sources accompanying the manuscript When Is Evidence Ancestry Worth Acquiring? Dependency-Aware Verification under Limited Lookahead."
