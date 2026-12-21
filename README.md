@@ -1,14 +1,15 @@
 # DAVA: Dependency-Aware Verification under Limited Lookahead
 
-**Companion artifact for:** *When Is Evidence Ancestry Worth Acquiring? Dependency-Aware Verification under Limited Lookahead* (manuscript V1.1).  
+**Companion artifact for:** *The Sequential Value of Evidence Ancestry: Dependency-Aware Verification under Limited Lookahead* (revised manuscript V1.3; proposed title).  
 **Author:** Vinod Chandra S S, Department of Computer Science, University of Kerala, India.  
-**Artifact version:** 1.3.0 (recovery verified; recovered controlled payload included)
+**Artifact version:** 1.4.0 (manuscript V1.3 diagnostic extension)
 
 ## Scope
 
-DAVA studies when evidence ancestry is worth acquiring in sequential verification with limited lookahead. This repository contains the recovered historical experiment implementations and available numerical outputs, as well as an exact rational witness checker and the published aggregate tables. The evidence is substantially expanded, but full end-to-end reproduction remains conditional on recovering original missing files. The companion manuscript and Supplement V1.1 provide the formal model, proofs, protocols, reported comparisons, and limitations.
+DAVA studies when evidence ancestry is worth acquiring in sequential verification with limited lookahead. This repository contains the recovered historical experiment implementations and available numerical outputs, as well as an exact rational witness checker and the published aggregate tables. The evidence is substantially expanded, but full end-to-end reproduction remains conditional on recovering original missing files. The companion manuscript and Supplement V1.3 provide the formal model, proofs, protocols, reported comparisons, and limitations.
 
 - `proof/`: the original standard-library rational arithmetic checker and its saved output.
+- [diagnostics/V1.3/README.md](diagnostics/V1.3/README.md): exact positive-cost extension, local sensitivity, and post hoc archived-output diagnostics.
 - `aggregates/`: preserved aggregate CSV/JSON evidence, including matched-budget comparisons, protection and textual-network experiments, AVeriTeC gold-evidence replay, controlled-copy replay, and sensitivity results.
 - `experiments/`: 45 historical Python implementations (original bytes).
 - `results/` and `archived_results/`: available numerical result files; large files are compressed losslessly and can be restored with the supplied utility.
@@ -31,7 +32,7 @@ python verify_release.py
 python verify_release.py --witness
 ```
 
-The first command checks file integrity and validates the saved rational witness's positive-cost bound. The second also executes the existing small, deterministic exact arithmetic checker and compares its output with the archived JSON. This is verification of the mathematical witness, not a rerun of the empirical experiments. Sample output is a PASS status and the number of verified files; with `--witness` the exact output must also match.
+The first command checks file integrity and validates the saved rational witness's positive-cost bound. The second also executes the original and revised deterministic exact arithmetic checkers and compares their outputs with the archived JSON. This is verification of the mathematical witness, not a rerun of the empirical experiments. Sample output is a PASS status and the number of verified files; with `--witness` the exact output must also match.
 
 To inspect the original witness independently:
 
@@ -40,6 +41,10 @@ python proof/DAVA_M03_exact_verification.py
 ```
 
 The zero-price forced-first risks imply the positive common acquisition cost bound: min(F,E,2/5) - S = 8833/445000, and division by the three-query cap gives 8833/1335000. This strict sufficient bound is analytic; no new policy simulation is needed.
+
+## Manuscript V1.3 diagnostic extension
+
+Version 1.4.0 adds the 20-point local rational sensitivity analysis and checks of the positive acquisition cost 0.005. It also supplies archived-output aggregate posterior diagnostics, acquisition-saving intervals, paired sign tests and positive-case medians. These are post hoc manuscript-level analyses, not independent empirical replications. Their scope and commands are documented in [the diagnostic guide](diagnostics/V1.3/README.md). The previous controlled payload remains unchanged.
 
 ## Interpretation and availability
 
