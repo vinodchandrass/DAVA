@@ -1,5 +1,5 @@
 {
-  "status": "expanded_controlled_recovery_public_deposit",
+  "status": "controlled_recovery_and_review_diagnostics_public_deposit",
   "archive_sha256": "6f795c45bae3ffc3dd88eb7e906a47b088b6869fa6aee34dec43df29eb6069cf",
   "entries": [
     {
@@ -97,16 +97,16 @@
   "files": {
     ".gitattributes": "63608322943f0daf9bc86d88163c551e187b68bf21a3bbafe488b47e1aa59073",
     ".gitignore": "51310ef18661a66b70a30ba585ad8fe92d98ac60bff611849a2e68e50944787e",
-    "CITATION.cff": "8d84b1890e4c2340789fad41f95c87bf08d1b742e2f405187ad9973ecb399b72",
-    "DATA_LICENSE.md": "562c6f9318d430429ea0cdfc942fd515593c791637aa9d455b7200e809094ce5",
+    "CITATION.cff": "e107312e489204cf7a6e4d33505527e7c0471fce3b2ca785784d2346f88823bf",
+    "DATA_LICENSE.md": "e6166db83a460bbce81827af141e9625c1967818f13a4cb6bd5d1a336376d959",
     "D_A07_2C_2C_leakage_audit.py": "438f593a0ff04206f4e59c8428066db60ef3a93d7b73720c0a14c88e60776353",
     "D_A07_2C_2D_identifier_audit.py": "d1f78eb8c32c07773ad0e6c1f56022b14321a4643593371037a8414bd10b6e89",
     "LICENSE": "9987c40483bfe2a69e04ef619a3857a73f29d23964732d0e114d6ba4ac15f43c",
     "LICENSE-CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
     "M09.11_RECOVERY.md": "62de0e86cc63188c94946778dc3674d8ea3966c0fd59dacccd2d39c01a431a2b",
-    "README.md": "8fcda7b822743fd38c3cf6278f47603b9757b73bced29fd50e7743dc820dd517",
-    "REPRODUCE.md": "56815b48047bc7c5a73bca2c3a821ad814265d70d8affc763a2221e68ba3ab16",
-    "RESULTS_INDEX.md": "c4c11ff34fa3a2a5439c1163eb204fd3ed3641a6515b1a741cbab5397e6eb531",
+    "README.md": "096fe8ca3f9308854be37bae19ea7226c54025a2b94f9f7f24abc692112d4152",
+    "REPRODUCE.md": "6edf39431d1923db0bd7c99291c4034fbddd1387e4beb0229adb5589d47b9d5b",
+    "RESULTS_INDEX.md": "6b53843af590bb3f40a8807c452fb7cd5aef48136da77c1234352d1cbd4546ef",
     "aggregates/D-A01-1/horizon_summary.csv": "ae9b72f21665887c0844051f501558a9417413818fd8441918aaff75939ede67",
     "aggregates/D-A01-3/horizon_summary.csv": "d2b521ed8805b1f2c1d3088ab60d3b2aed46a62ff9520453e0954aa97b07dc2a",
     "aggregates/D-A01-3/independent_model_performance.csv": "4fdd8ab2fd32af563a29f549bea510a04904d4c224e375773d358b21dc1d8ac3",
@@ -342,7 +342,7 @@
     "tools/collect_original_artifacts.py": "177af2a9e4816321eb63bc4e459bac750ef65d686c0bebc22875b752449f86bd",
     "tools/restore_archived_results.py": "d656f09da9aac9f69f46bbde2adbd427fc84a21b9207d5ed2bade8b98a3cc8a6",
     "tools/stage_public_recovery.py": "8210544c09cf0594134829d9db6afb449f688d8ecebd4307608677ded3aa0c32",
-    "verify_release.py": "62bbac26c2ea45d4fa898e34f14983be53dd234d279da5baa74b0dc20bf93d09",
+    "verify_release.py": "79ebba2ca894ffe03c001d7d0d40a2fc8a3549d2cd2f1c3c3b8eb20b8a4356bf",
     "audit/current_dava_runtime.json": "5855bfd6af076ca3ef567f2633d2c94eaad888195719e2964afad72290ef295e",
     "results/D-A01-3/independent_oracle_grid.csv.gz": "eed2e9e303305cf33e85a093f7d35d411afba76307257f22aff94d18e9a4a2bf",
     "results/D-A02-1/complementarity_grid.csv.gz": "18520cc8b24ded9fc55db0d13544af943a858834ac1b032e4264129ce9c557bb",
@@ -386,10 +386,14 @@
     "results/D-A06-5/evaluation/extraction_traces.jsonl": "a32f3e2b24c9ad8a429ef724f224b5392f6f8d2be18551ad667fa8a3731e9b09",
     "results/D-P03/decision_value_grid.csv.gz": "9506d7a9ac3e0b8bef7a544cdecabd24f6fd4bf29ef6a41f418444875f299f4d",
     "results/D-P03B/dominance_verification.csv.gz": "8604ee1621c2ca4360cfdacdca6ebeeb56bd7d88d663b866c5f33a2776efbc21",
-    "results/D-P06/lookahead_policy_grid.csv.gz": "1a66ff55186797ca62d18d2da084330270b0e47b033e0236bd5a5a0ec02030df"
+    "results/D-P06/lookahead_policy_grid.csv.gz": "1a66ff55186797ca62d18d2da084330270b0e47b033e0236bd5a5a0ec02030df",
+    "diagnostics/V1.3/README.md": "7d3a5587146a258af00de5b5057a826e02c51a687f274fb0dd5cee86e9b5f33e",
+    "diagnostics/V1.3/review_diagnostics.py": "fab6603abc3a87d585454370637d881894fde46ba43d41a87130fabc1850f658",
+    "diagnostics/V1.3/exact_extension.json": "599abbd8f0fc13b2bf7b1887a7c65d05acabff6b2a791b0375ac188b8328a49f",
+    "diagnostics/V1.3/review_diagnostics.json": "1e6309058f7405047887cb6eac9244689ab2cae9c3a7adcb4777b3417f8df81f"
   },
-  "artifact_version": "1.3.0",
-  "manuscript_version": "1.1",
+  "artifact_version": "1.4.0",
+  "manuscript_version": "1.3",
   "repository": "https://github.com/vinodchandrass/DAVA",
   "license_scope": {
     "code_and_documentation": "MIT",
@@ -401,5 +405,9 @@
   "recovered_private_files_verified": 1700,
   "saved_output_tables_reconciled": 13,
   "recovered_controlled_result_files": 43,
-  "public_controlled_payload_present": true
+  "public_controlled_payload_present": true,
+  "previous_public_commit": "062c64b12c11c634a045ec14a26fd62538b87ed1",
+  "review_diagnostic_scope": "post_hoc_exact_mathematics_and_archived_output_aggregates",
+  "local_sensitivity_points": 20,
+  "empirical_experiments_rerun": false
 }
