@@ -20,3 +20,14 @@
 The experimental identifiers are unchanged. The CSVs copied from the source archive retain their original bytes. The selected model summaries preserve aggregate fields only; the reviewed decision-count table was derived descriptively from archived policy outcomes. The manifest records original member names and hashes without exposing omitted content.
 
 All confidence intervals supplied in the released model summaries are the original reported intervals. The released aggregates do not include every interval, candidate exclusion table, raw record, or historical implementation reported in the companion article. See the article and supplement for complete reported numerical interpretation, including the alternate-resampling caveat in the external replay.
+
+
+## V1.4.0 diagnostic extension
+
+| Path | Scope |
+|---|---|
+| diagnostics/V1.3/exact_extension.json | Exact zero/positive-price witness, bounded-lookahead trace, horizon gains and twenty local sensitivity points |
+| diagnostics/V1.3/review_diagnostics.json | Saved post hoc aggregate posterior summaries, paired acquisition bootstrap, paired sign tests, structural-eligible count and positive-case summaries |
+| diagnostics/V1.3/review_diagnostics.py | Exact checker and read-only archived-output diagnostic calculations |
+
+The additional post hoc confidence intervals are distinguished from the original archived intervals; no historical empirical experiment is repeated.
