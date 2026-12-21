@@ -30,6 +30,7 @@ def verify(witness=False):
         "files_verified": len(files),
         "strict_sufficient_positive_cost_bound": str(margin / 3),
         "exact_witness_rechecked": False,
+        "exact_extension_rechecked": False,
         "empirical_experiments_rerun": False,
     }
     if witness:
@@ -40,6 +41,13 @@ def verify(witness=False):
         if json.loads(stdout) != saved:
             raise ValueError("Exact witness differs from archived result")
         result["exact_witness_rechecked"] = True
+        subprocess.check_output([sys.executable, str(ROOT / "diagnostics/V1.3/review_diagnostics.py"), "--check-exact"], text=True, cwd=ROOT)
+        result["exact_extension_rechecked"] = True
+    exact = json.loads((ROOT / "diagnostics/V1.3/exact_extension.json").read_text(encoding="utf-8"))
+    aggregate = json.loads((ROOT / "diagnostics/V1.3/review_diagnostics.json").read_text(encoding="utf-8"))
+    if len(exact["local_grid"]) != 20 or any(aggregate.get(key) != value for key, value in exact.items()):
+        raise ValueError("V1.3 diagnostic output mismatch")
+    result["local_sensitivity_points"] = len(exact["local_grid"])
     return result
 
 if __name__ == "__main__":
