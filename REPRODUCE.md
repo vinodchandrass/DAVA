@@ -10,7 +10,9 @@ From the repository root:
 python verify_release.py --witness
 ```
 
-This checks the deposited files against SHA-256 and independently recalculates the exact rational witness. It does not rerun empirical experiments.
+This checks the deposited files against SHA-256 and independently recalculates the original exact rational witness and the V1.3 positive-cost and local-sensitivity extension. It does not rerun empirical experiments.
+
+The V1.3 diagnostic guide ([diagnostics/V1.3/README.md](diagnostics/V1.3/README.md)) explains dependency-free exact verification, reaggregation of public archived outputs, and the access boundary for private external inputs.
 
 ## 2. Restore the archived numerical outputs
 
