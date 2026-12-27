@@ -1,0 +1,190 @@
+{
+  "scope": "extension files only; excludes manifest itself",
+  "files": [
+    {
+      "path": "diagnostics/V2.0/EV01/EV01_3B.py",
+      "bytes": 2958,
+      "sha256": "2165f772aeccfe84465260282e0f8db5fc1f68d1413d9772be25c36598341a6a"
+    },
+    {
+      "path": "diagnostics/V2.0/EV01/feasibility_report.json",
+      "bytes": 606,
+      "sha256": "96117a0c0f141a9e75aac3297c86c8c63087ea5b49fd328e5491a0a2effb4c3b"
+    },
+    {
+      "path": "diagnostics/V2.0/EV01/retrieval_report.json",
+      "bytes": 353,
+      "sha256": "cffc4775676bbfaeab9f2fc1d31ed80c0f230c145553413767ef600791b858b4"
+    },
+    {
+      "path": "diagnostics/V2.0/README.md",
+      "bytes": 1220,
+      "sha256": "6f684f61789362fbc676341bc16c6dcd822b8a2988bc3c314261a280776071af"
+    },
+    {
+      "path": "diagnostics/V2.0/X02/DAVA_X02.py",
+      "bytes": 2503,
+      "sha256": "31c6d995c9dd37dd66c63d2cde0de2e468ec538e087f00ca385b8903cd0d0f89"
+    },
+    {
+      "path": "diagnostics/V2.0/X03/DAVA_X03.py",
+      "bytes": 2502,
+      "sha256": "da755f55f6500094660f99739324b2c2c3ef19ba6e47c8dab76a0c4100e60236"
+    },
+    {
+      "path": "diagnostics/V2.0/X03/X03_outputs/grid.csv",
+      "bytes": 32010,
+      "sha256": "fa6efc36e7a897b7946e8d6f657732292043f98de181252e55018dd6112d58cd"
+    },
+    {
+      "path": "diagnostics/V2.0/X03/X03_outputs/summary.json",
+      "bytes": 610,
+      "sha256": "04dc19f0924536adde129c633213467b34b297a7062ac38b19aebedf4cdf0a6c"
+    },
+    {
+      "path": "diagnostics/V2.0/X04/DAVA_X04.py",
+      "bytes": 1306,
+      "sha256": "0347435bbbf17efe8b91b7d574a529c2c840a12235e0cf456a94c76375a8af3a"
+    },
+    {
+      "path": "diagnostics/V2.0/X04/DAVA_X04_results.json",
+      "bytes": 5275,
+      "sha256": "25cbea4d7fd543149a0671f7b652b661c9279cf636d4fbf37244ac1104dc42f0"
+    },
+    {
+      "path": "diagnostics/V2.0/X05/DAVA_X05_finalize.py",
+      "bytes": 1442,
+      "sha256": "354c4f6d8836ec6428bc5a24135f3317325df3bd8f00a4ad5e487b34e99620a4"
+    },
+    {
+      "path": "diagnostics/V2.0/X05/DAVA_X05_policy_panels.csv",
+      "bytes": 1041,
+      "sha256": "17343026bba49405bdb6415be53f5e3b3a862ce2364245fb278fb6b29a2e7833"
+    },
+    {
+      "path": "diagnostics/V2.0/X05/DAVA_X05_risk_coverage.csv",
+      "bytes": 2717,
+      "sha256": "f896f120e5098785c362c5a55fb2131b8e02949e779c28315d0a5f48102704b1"
+    },
+    {
+      "path": "diagnostics/V2.0/X06/DAVA_X06_acquire.py",
+      "bytes": 3173,
+      "sha256": "fbafe1d4a67f521c52176b51afb3a076b188ffc481f94e9042c87ac9d0eb84b6"
+    },
+    {
+      "path": "diagnostics/V2.0/X06/DAVA_X06_final_summary.json",
+      "bytes": 381,
+      "sha256": "6f0840feebe5d7fb6f570291f0edf30b59d39f004356b5cb225ded80b3c86b67"
+    },
+    {
+      "path": "diagnostics/V2.0/X06/DAVA_X06_screen.py",
+      "bytes": 2210,
+      "sha256": "f2be59af4ad27b2cd78795fb2ff87d3513d4c15bdc592bdc3a34cd31da290e26"
+    },
+    {
+      "path": "diagnostics/V2.0/X06/DAVA_X06_screen_summary.json",
+      "bytes": 164,
+      "sha256": "4811291a34f400e7cce1c55686b28e7fb8246278ed2b385887a80a2516f6ef93"
+    },
+    {
+      "path": "diagnostics/V2.0/X07_X08/DAVA_X07_X08.py",
+      "bytes": 1391,
+      "sha256": "dadf3913ff7e0b086482fde9af118f98e2ffdc2e9a2006c0994dbbb5557444f3"
+    },
+    {
+      "path": "diagnostics/V2.0/X07_X08/DAVA_X07_X08_results.csv",
+      "bytes": 2665,
+      "sha256": "887a3c6a77eb32a89331e5a4fd49733f0078d58a85a2eacb31349258738bed91"
+    },
+    {
+      "path": "diagnostics/V2.0/X11_X13/X11_theory.tex",
+      "bytes": 2320,
+      "sha256": "c478578c760b54fda028e05ced71260bfa994bd873027bf1abe13d61b1cd4d9c"
+    },
+    {
+      "path": "diagnostics/V2.0/X11_X13/X12.py",
+      "bytes": 3312,
+      "sha256": "cf676c8d79a9d69c5c42f9ec12a6f36fab5def149efe3377482a28a49059e297"
+    },
+    {
+      "path": "diagnostics/V2.0/X11_X13/X12_metadata.json",
+      "bytes": 400,
+      "sha256": "ff13d52db0698e9725caddea183cdde837c4891ba493fd37ef868fbaef0e8287"
+    },
+    {
+      "path": "diagnostics/V2.0/X11_X13/X12_results.csv",
+      "bytes": 344,
+      "sha256": "61f43f85cefdc0cd98e44ab1a4818dfe003c9980cd4ec66e4e660b1427dd2582"
+    },
+    {
+      "path": "diagnostics/V2.0/X11_X13/X13.py",
+      "bytes": 2410,
+      "sha256": "885104628f61600865d51fb4e15e0e0cd9db01e0fce17de2b6a70b9247bdb687"
+    },
+    {
+      "path": "diagnostics/V2.0/X11_X13/X13_results.csv",
+      "bytes": 320,
+      "sha256": "acd72a18abe4a2c26328b815d3d1698543fbe774d6744945816b1d5075fd8b20"
+    },
+    {
+      "path": "diagnostics/V2.0/X14_X16/README.md",
+      "bytes": 1219,
+      "sha256": "e3a3b47d6cf5483710a3a3ce82d6104b8d175eba97a84134df153e7d9fc3a4b4"
+    },
+    {
+      "path": "diagnostics/V2.0/X14_X16/metadata.json",
+      "bytes": 688,
+      "sha256": "314fa3c6154c7de89afe2319b6de62d6160c42f63344b0e60b4a45bf5120aa32"
+    },
+    {
+      "path": "diagnostics/V2.0/X14_X16/run.py",
+      "bytes": 4551,
+      "sha256": "49d9142c63a35ddd470f72b009e74012101602a538e35a592c48cd9f3249491d"
+    },
+    {
+      "path": "diagnostics/V2.0/X14_X16/scenario_results.csv",
+      "bytes": 189127,
+      "sha256": "338d7523fbcbb0e385e51784050828ecea0c51068b1f44c374a43d9e08019acc"
+    },
+    {
+      "path": "diagnostics/V2.0/X14_X16/summary.csv",
+      "bytes": 1180,
+      "sha256": "022abf6115a4e6305ef164f72ccfc714f8c0c49204b8fc18b0b00984fca42b63"
+    },
+    {
+      "path": "diagnostics/V2.0/X14_X16/timing.csv",
+      "bytes": 5191,
+      "sha256": "27ce0795e6c9ef8ab99a315cd741228aed247299bbbb25c93d0d6c7159574092"
+    },
+    {
+      "path": "diagnostics/V2.0/X19/run.py",
+      "bytes": 6291,
+      "sha256": "a349308943d4e60d6414c4dc92447c384ae65109664bc53088f7b231b8f75a72"
+    },
+    {
+      "path": "diagnostics/V2.0/X19/summary.csv",
+      "bytes": 2459,
+      "sha256": "9a96a2c147b84661b53d7613878ab64192b9ea314a12c968d92a40d4b614e3db"
+    },
+    {
+      "path": "diagnostics/V2.0/X21/X21_check.py",
+      "bytes": 2012,
+      "sha256": "b2706401f166997b303f1ce4b4254bf4df8c71bf4056744c46bf3041569964c0"
+    },
+    {
+      "path": "diagnostics/V2.0/X21/X21_results.json",
+      "bytes": 255,
+      "sha256": "40be9376e6e868098c3368ea9e066539371b150344a20b34c87bca8409bad67f"
+    },
+    {
+      "path": "diagnostics/V2.0/X21/X21_theory.tex",
+      "bytes": 4796,
+      "sha256": "d04fa24c4ce3c24fb7ec6cc3263dfea4a1dc0e1825f5a2d2668e3c1e32a99100"
+    },
+    {
+      "path": "figure_sources/DAVA_Figure_01_Corrected.drawio",
+      "bytes": 11965,
+      "sha256": "86972de8076e9c1ec4d339af3d286dfa4d13912921b4e69ca7b05b1ecdf0ffba"
+    }
+  ]
+}

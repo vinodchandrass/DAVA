@@ -1,0 +1,29 @@
+\subsection{Resource-adjusted structural value and depth guarantees}
+Fix a model and a decision state $x=(H,\mathbf B,h)$. Consider a structural-first strategy followed only by factual acquisitions. Assume a finite family $\mathcal P$ of all feasible factual continuation plans with the post-probe resources and horizon, with a common plan domain for every positive-probability structural outcome $z$. A plan may depend on subsequent factual observations but not on $z$ until selected. Assume that a plan can also be executed without observing $z$, by reserving the same resources and one horizon unit, and that its conditional loss $j_\pi(z)$ agrees with its loss conditional on the potential probe outcome in this reserved experiment. This requires that the probe does not physically alter the latent process, future factual channels or plan availability. Include all terminal verdicts in the family. Let $J_R=\min_{\pi\in\mathcal P}\E j_\pi(Z)$, $J_F$ be the unrestricted factual-only optimum, and $\Omega=J_R-J_F\ge0$.
+\begin{proposition}[Resource-adjusted continuation selection]\label{prop:resourcevalue}
+The advantage of structural-first acquisition followed by optimal factual continuation over the unrestricted factual-only optimum is
+\begin{equation}
+\Delta_S=\Gamma-c_S-\Omega,\qquad
+\Gamma=\min_{\pi\in\mathcal P}\E j_\pi(Z)-\E\min_{\pi\in\mathcal P}j_\pi(Z).
+\end{equation}
+Thus strict improvement holds if and only if $\Gamma>c_S+\Omega$. Moreover, $\Gamma=0$ if and only if some single plan minimises conditional loss for almost every outcome.
+\end{proposition}
+\begin{proof}
+The structural-first loss is $c_S+\E\min_\pi j_\pi(Z)$. Subtracting it from $J_F=J_R-\Omega$ proves the identity. For any plan attaining $J_R$, its conditional loss minus the pointwise minimum is nonnegative. Its expectation is $\Gamma$, so equality holds exactly when that difference vanishes almost surely. Conversely, a common conditional minimiser attains both minima.
+\end{proof}
+This extends the two-plan identity to a finite family and makes the resource opportunity cost explicit. The result is an accounting identity in decision theory, not a new general information-complementarity theorem. It does not compare structural-first with all expanded adaptive policies. The assumptions exclude outcome-dependent plan availability unless a common executable plan representation is supplied.
+
+\begin{proposition}[Executed depth bound]\label{prop:depthbound}
+Fix a model, a finite horizon $h$ and a fixed acquisition family. Assume truncating the horizon only removes later acquisitions, without changing earlier costs, channels or feasible actions. Let $J_k(x)$ denote the exact optimum with at most $k$ acquisitions (and the same remaining resources). Let $V_{h,d}(x)$ be the actual expected loss of replanning exactly at depth $\min(d,k)$ at every remaining horizon $k$, for $1\le d\le h$. Then
+\begin{equation}
+0\le V_{h,d}(x)-J_h(x)\le J_d(x)-J_h(x).
+\end{equation}
+If every feasible acquisition at every reachable state satisfies $R(x)-c(a)-\E R(x')\le\epsilon$ for a common $\epsilon\ge0$, then
+\begin{equation}
+V_{h,d}(x)-J_h(x)\le \min\{R(x)-J_h(x),(h-d)\epsilon\}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+Feasibility gives the lower bound. Induct on the actual remaining horizon $k$. If the depth-$m$ optimiser, $m=\min(d,k)$, stops, its executed loss is $J_m=R$. Otherwise it selects an acquisition with $J_m=c+\E J_{m-1}(x')$. The induction hypothesis bounds executed child loss by $J_{\min(d,k-1)}(x')\le J_{m-1}(x')$ by horizon monotonicity. Thus executed loss is at most $J_m$. For the second bound, truncate an optimal $h$-step policy after $d$ acquisitions (or earlier if it stops), choosing the Bayes verdict there. The expected loss saved by the omitted tail is the sum of its conditional one-step net risk reductions, by telescoping terminal risks and acquisition costs. There are at most $h-d$ such steps, each bounded above by $\epsilon$. The truncated policy is feasible at depth $d$, so $J_d-J_h\le(h-d)\epsilon$. Finally $J_d\le R$.
+\end{proof}
+The bound concerns exact receding-depth planning within a fixed action family and correctly specified model, not state-cap or particle approximations. A uniform bound on reachable one-step gains is required; the current state's one-step value alone is insufficient. For restricted and expanded families, writing their executed losses as $V_F,V_E$ and exact values as $J_{F,h},J_{E,h}$ gives $V_E-V_F\le (J_{E,d}-J_{E,h})-(J_{F,h}-J_{E,h})$. Hence expansion cannot worsen executed loss when its exact full-horizon gain is at least the expanded depth gap. These bounds explain how the existing degradation witness can coexist with exact action-set monotonicity; they do not assert that the depth gap is inexpensive to evaluate.

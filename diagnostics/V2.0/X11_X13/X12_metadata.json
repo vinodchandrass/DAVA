@@ -1,0 +1,19 @@
+{
+  "calibration_binary": 506,
+  "heldout_binary": 427,
+  "intercept": [
+    -0.03361521309818251
+  ],
+  "slope": [
+    [
+      1.0151766256258727
+    ]
+  ],
+  "mapping": {
+    "CONTRADICT": 0,
+    "SUPPORT": 1,
+    "UNCLEAR": 2,
+    "INVALID": 3
+  },
+  "scope": "fixed first-three cached stances; terminal recalibration only; calibration partition reused for original channel; not adaptive replay"
+}

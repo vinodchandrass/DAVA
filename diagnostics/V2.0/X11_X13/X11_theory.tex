@@ -1,0 +1,16 @@
+\subsection{A sufficient condition for sequential structural acquisition}
+Let $b$ be a belief, $R(b)$ the terminal Bayes risk, and $Q_h(b,a)$ the exact forced-first risk including acquisition costs and optimal continuation. For a structural probe $S$ and any feasible continuation policy $\pi_z$ selected after observing $z$, define
+\[
+U_S=c_S+\sum_z P(z\mid b,S)J_{h-1}^{\pi_z}(b_z).
+\]
+Suppose $L_a\le Q_h(b,a)$ for every competing first acquisition $a\ne S$. If
+\[
+U_S<\min\{R(b),\min_{a\ne S}L_a\},
+\]
+then $S$ is uniquely optimal as the first action. Indeed, optimal continuation implies $Q_h(b,S)\le U_S$, and the strict inequalities establish the result. A computable, potentially loose lower bound is obtained by revealing the latent state without further charge after the competing first acquisition. Tighter bounds may be obtained by relaxing only selected continuation constraints. All bounds must apply to the same horizon, costs and feasible action set.
+
+For a structural probe that leaves the marginal truth belief unchanged, consider two feasible continuation policies $\pi_1,\pi_2$ that can also be executed without the probe. Write $j_i(z)$ for their conditional expected future loss including continuation costs, and $D(z)=j_1(z)-j_2(z)$. The improvement from choosing the continuation after observing $z$, relative to committing to the better of these two policies before observing $z$, is
+\[
+\Gamma=\frac{\mathbb E|D(Z)|-|\mathbb E D(Z)|}{2}.
+\]
+This follows from $\min(x,y)=(x+y-|x-y|)/2$ and the law of total expectation. Consequently $\Gamma>c_S$ is sufficient for a strict net benefit relative to that restricted commitment comparator. Strict positivity of $\Gamma$ requires positive probability of both signs of $D(Z)$. This identifies a continuation-ranking reversal as one mechanism of structural value even when immediate truth-decision value is zero. It does not establish superiority over every adaptive nonstructural policy; the preceding forced-first bound is required for that stronger conclusion. The comparison assumes that the continuation policies have the same feasible remaining resources with and without the probe, or that the no-probe comparator voluntarily reserves the probe's resource consumption. No global phase boundary or empirical prevalence follows from this identity.
