@@ -31,3 +31,26 @@ All confidence intervals supplied in the released model summaries are the origin
 | diagnostics/V1.3/review_diagnostics.py | Exact checker and read-only archived-output diagnostic calculations |
 
 The additional post hoc confidence intervals are distinguished from the original archived intervals; no historical empirical experiment is repeated.
+
+## Manuscript extension deposit (2026-12-27)
+
+The extension deposit is pinned at [0d5280613ab6](https://github.com/vinodchandrass/DAVA/tree/0d5280613ab62ea5df72420be0f3aca4bb9ba813). It supplements, rather than replaces, version 1.4.0.
+
+| Path | Scope |
+|---|---|
+| [diagnostics/V2.0/X02/](diagnostics/V2.0/X02/) | Mathematical implementation |
+| [diagnostics/V2.0/X03/](diagnostics/V2.0/X03/) | Sensitivity grid |
+| [diagnostics/V2.0/X04/](diagnostics/V2.0/X04/) | Horizon diagnostics |
+| [diagnostics/V2.0/X05/](diagnostics/V2.0/X05/) | Policy and risk–coverage summaries |
+| [diagnostics/V2.0/X06/](diagnostics/V2.0/X06/) | Exploratory acquisition and negative findings |
+| [diagnostics/V2.0/X07_X08/](diagnostics/V2.0/X07_X08/) | Paired model diagnostics |
+| [diagnostics/V2.0/X11_X13/](diagnostics/V2.0/X11_X13/) | Theory, calibration and model comparison |
+| [diagnostics/V2.0/X14_X16/](diagnostics/V2.0/X14_X16/) | Robustness and timing |
+| [diagnostics/V1.8/](diagnostics/V1.8/) | Earlier SciFact aggregate deposit |
+| [diagnostics/V2.0/X19/](diagnostics/V2.0/X19/) | SciFact implementation and aggregate results |
+| [diagnostics/V2.0/X21/](diagnostics/V2.0/X21/) | Mathematical checker and saved results |
+| [diagnostics/V2.0/EV01/](diagnostics/V2.0/EV01/) | Unvalidated feasibility investigation; no verified ancestry or truth labels |
+| [figure_sources/DAVA_Figure_01_Corrected.drawio](figure_sources/DAVA_Figure_01_Corrected.drawio) | Editable figure source |
+| [diagnostics/V2.0/extension_manifest.json](diagnostics/V2.0/extension_manifest.json) | Extension SHA-256 inventory |
+
+Restricted inputs are not redistributed; complete end-to-end reproduction is not claimed. No empirical experiments were rerun. At the pinned extension commit, the author reported a Git-blob SHA-256 audit passing 296 original and 37 extension manifest entries, with zero failures.
