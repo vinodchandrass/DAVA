@@ -1,0 +1,3 @@
+# Manuscript extension deposit (partial)
+
+This directory contains transcribed aggregate JSON reports from the preserved local X21 and EV01 outputs. It is an incremental deposit, not a complete V2.0 release. X21 reports recorded exact-arithmetic checks; the checker has not been deposited here. EV01 is a feasibility investigation, excluded from policy evaluation: no independently verified ancestry or truth labels were established. No third-party abstracts or evidence caches are redistributed. Existing X19 aggregates remain in ../V1.8/. Other extension scripts and results, figure source, full mapping and manifest reconciliation remain pending. No experiments were rerun for this deposit.

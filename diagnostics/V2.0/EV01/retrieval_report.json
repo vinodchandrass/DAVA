@@ -1,0 +1,11 @@
+{
+  "status": "RETRIEVAL_COMPLETE_NOT_VALIDATED",
+  "candidates": 100,
+  "queue_sha256": "9ce5ee4eacab45790eedfc50014d7cfcec74e6aff548c585873b879372d9852e",
+  "crossref_exact_matches": 99,
+  "abstracts_available": 90,
+  "records_with_retrieval_errors": 1,
+  "verified_ancestry": 0,
+  "verified_truth": 0,
+  "institutional_pages_retrieved": 0
+}

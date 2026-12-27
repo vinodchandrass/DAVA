@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "finite_loss_matrix_checks": 1000,
+  "finite_tree_depth_checks": 1200,
+  "seed": 20261227,
+  "arithmetic": "exact rational",
+  "scope": "algebraic finite-tree checks; not independent human proof review or empirical reproduction"
+}

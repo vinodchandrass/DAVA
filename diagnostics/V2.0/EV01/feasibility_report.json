@@ -1,0 +1,22 @@
+{
+  "stage": "DAVA-EV01.3C",
+  "status": "CANDIDATE_SCREEN_COMPLETE",
+  "counts": {
+    "records": 566566,
+    "eligible_metadata_records": 194025,
+    "single_doi_candidates": 146478,
+    "missing_or_multiple_dois": 39434,
+    "doi_conflict": 8113
+  },
+  "unique_dois": 139670,
+  "multiple_release_dois": 6215,
+  "direct_source_candidates": 63220,
+  "review_queue_size": 100,
+  "queue_strata": {
+    "direct_source_candidate": 50,
+    "shared_source_candidate": 50
+  },
+  "verified_ancestry_edges": 0,
+  "verified_truth_labels": 0,
+  "scientific_gate": "PENDING_MANUAL_VERIFICATION"
+}
